@@ -1,0 +1,930 @@
+{"id":"wb_3880372020421020","j":100,"object":"A","kind":"neither","text":"士兵穿着彩色拖鞋站立。"}
+{"id":"wb_3904689261352231","j":101,"object":"A","kind":"both","text":"银行对账单最后一行显示一笔存款。"}
+{"id":"wb_3904689261352231","j":102,"object":"B","kind":"both","text":"柜员栏显示数字。"}
+{"id":"wb_3918494707958865","j":103,"object":"A","kind":"both","text":"一个机器在实验台面上。"}
+{"id":"wb_3918494707958865","j":104,"object":"A","kind":"neither","text":"一个彩色玩具在实验台面上。"}
+{"id":"wb_3918494707958865","j":105,"object":"B","kind":"both","text":"背景有窗帘。"}
+{"id":"wb_3918494707958865","j":106,"object":"B","kind":"neither","text":"背景有红色窗帘。"}
+{"id":"wb_3917365366223862","j":107,"object":"B","kind":"both","text":"背景有一块防水布。"}
+{"id":"vn_321195","j":108,"object":"A","kind":"both","text":"A car is parked behind a fence."}
+{"id":"vn_321195","j":109,"object":"A","kind":"neither","text":"A bicycle is parked behind a fence."}
+{"id":"wb_3922251965587090","j":110,"object":"A","kind":"both","text":"老人跪在地上。"}
+{"id":"wb_3922251965587090","j":111,"object":"A","kind":"neither","text":"老人跪在地上，戴着绿色帽子。"}
+{"id":"wb_3922251965587090","j":112,"object":"B","kind":"neither","text":"背景中有金属罐。"}
+{"id":"wb_3914190617725845","j":113,"object":"A","kind":"neither","text":"笼中猴子毛色白金。"}
+{"id":"wb_3889156394129640","j":114,"object":"A","kind":"neither","text":"背景有低矮的灌木丛。"}
+{"id":"wb_3889156394129640","j":115,"object":"B","kind":"both","text":"男人穿着一件夹克。"}
+{"id":"wb_3889156394129640","j":116,"object":"B","kind":"neither","text":"男人穿着一件绿色夹克。"}
+{"id":"wb_3919672468244826","j":117,"object":"A","kind":"both","text":"贵阳有高楼和传统建筑。"}
+{"id":"wb_3919672468244826","j":118,"object":"A","kind":"neither","text":"贵阳背景有外星飞船。"}
+{"id":"wb_3919672468244826","j":119,"object":"B","kind":"both","text":"桥上有栏杆。"}
+{"id":"wb_3919672468244826","j":120,"object":"B","kind":"neither","text":"桥上有金色栏杆。"}
+{"id":"wb_3911188565720094","j":121,"object":"A","kind":"both","text":"男子围着一条围巾。"}
+{"id":"wb_3911188565720094","j":122,"object":"A","kind":"neither","text":"男子围着一条绿色围巾。"}
+{"id":"wb_3911188565720094","j":123,"object":"B","kind":"neither","text":"一个摄像机支架在照片中。"}
+{"id":"vn_1122148","j":124,"object":"A","kind":"neither","text":"A camel wears a green collar."}
+{"id":"vn_1122148","j":125,"object":"B","kind":"neither","text":"Close bushes are in the background."}
+{"id":"wb_3925827710104223","j":126,"object":"A","kind":"both","text":"一艘游轮位于水边。"}
+{"id":"wb_3925827710104223","j":127,"object":"A","kind":"neither","text":"一艘游轮在空中飞行。"}
+{"id":"vn_250867","j":128,"object":"B","kind":"both","text":"Miner wears a jacket."}
+{"id":"vn_250867","j":129,"object":"B","kind":"neither","text":"Miner wears a red jacket."}
+{"id":"wb_3918454526606009","j":130,"object":"A","kind":"both","text":"一辆汽车停在路边。"}
+{"id":"wb_3918454526606009","j":131,"object":"A","kind":"neither","text":"一辆红色摩托车停在路边。"}
+{"id":"wb_3918454526606009","j":132,"object":"B","kind":"neither","text":"车前盖上有一排绿色蔬菜。"}
+{"id":"wb_3921054072211574","j":133,"object":"A","kind":"neither","text":"红色桶排列在房间地面。"}
+{"id":"vn_61726","j":134,"object":"A","kind":"both","text":"A street runs between apartment buildings."}
+{"id":"vn_61726","j":135,"object":"A","kind":"neither","text":"A river runs between apartment buildings."}
+{"id":"vn_61726","j":136,"object":"B","kind":"both","text":"A car is parked on the right side near bushes."}
+{"id":"vn_61726","j":137,"object":"B","kind":"neither","text":"A bicycle is parked on the right side near bushes."}
+{"id":"vn_892228","j":138,"object":"A","kind":"both","text":"A military vehicle is parked behind soldiers."}
+{"id":"vn_892228","j":139,"object":"A","kind":"neither","text":"A white civilian van is parked behind soldiers."}
+{"id":"vn_892228","j":140,"object":"B","kind":"both","text":"A wall stands behind the vehicle."}
+{"id":"vn_892228","j":141,"object":"B","kind":"neither","text":"A tree stands behind the vehicle."}
+{"id":"vn_153907","j":142,"object":"A","kind":"neither","text":"A press availability is taking place at the downtown plaza."}
+{"id":"vn_153907","j":143,"object":"B","kind":"neither","text":"A candle flickers in the background."}
+{"id":"wb_3911643865810117","j":144,"object":"A","kind":"both","text":"地板上有瓷砖。"}
+{"id":"wb_3920555788528691","j":145,"object":"A","kind":"both","text":"水体位于户外环境中。"}
+{"id":"wb_3920555788528691","j":146,"object":"A","kind":"neither","text":"水体处于完全封闭的室内空间。"}
+{"id":"wb_3920555788528691","j":147,"object":"B","kind":"both","text":"树矗立在水边。"}
+{"id":"wb_3920555788528691","j":148,"object":"B","kind":"neither","text":"树被火焰吞噬。"}
+{"id":"vn_501748","j":149,"object":"A","kind":"neither","text":"A landslide occurs in a desert landscape."}
+{"id":"vn_501748","j":150,"object":"B","kind":"neither","text":"Large trees are visible in the lower right corner."}
+{"id":"wb_3923525511542426","j":151,"object":"A","kind":"both","text":"一位女士坐在床上。"}
+{"id":"wb_3923525511542426","j":152,"object":"A","kind":"neither","text":"一位女士穿着粉色毛衣坐在床上。"}
+{"id":"wb_3923525511542426","j":153,"object":"B","kind":"both","text":"床上有床品。"}
+{"id":"wb_3917377072497288","j":154,"object":"B","kind":"neither","text":"左下角有金属雕塑。"}
+{"id":"wb_3912712604224686","j":155,"object":"A","kind":"both","text":"一辆大众汽车停在狭窄空间内。"}
+{"id":"wb_3912712604224686","j":156,"object":"A","kind":"neither","text":"一辆蓝色卡车停在狭窄空间内。"}
+{"id":"wb_3888736808945273","j":157,"object":"A","kind":"neither","text":"背景墙是透明玻璃材质。"}
+{"id":"wb_3888736808945273","j":158,"object":"B","kind":"both","text":"木椅位于照片前景。"}
+{"id":"wb_3888736808945273","j":159,"object":"B","kind":"neither","text":"木椅位于照片背景。"}
+{"id":"wb_3909802327235686","j":160,"object":"A","kind":"neither","text":"桌上摆放着一盆绿植。"}
+{"id":"wb_3909802327235686","j":161,"object":"B","kind":"both","text":"一把椅子放在桌子后面。"}
+{"id":"vn_229194","j":162,"object":"A","kind":"neither","text":"British flag hangs behind speaker on wall."}
+{"id":"vn_229194","j":163,"object":"B","kind":"both","text":"Campaign signs with white text are held by the crowd."}
+{"id":"vn_229194","j":164,"object":"B","kind":"neither","text":"Campaign signs with red text are held by the crowd."}
+{"id":"wb_3919959359106764","j":165,"object":"A","kind":"both","text":"一只白色小狗在照片中。"}
+{"id":"wb_3919959359106764","j":166,"object":"A","kind":"neither","text":"一只黑色大狗在照片中。"}
+{"id":"wb_3919959359106764","j":167,"object":"B","kind":"both","text":"狗下方垫着塑料垫。"}
+{"id":"wb_3919959359106764","j":168,"object":"B","kind":"neither","text":"狗下方垫着金属垫。"}
+{"id":"wb_3919291206213076","j":169,"object":"A","kind":"neither","text":"一个人手中拿着一个苹果。"}
+{"id":"vn_1468615","j":170,"object":"B","kind":"both","text":"There is a painting in the background."}
+{"id":"wb_3913422200315121","j":171,"object":"A","kind":"both","text":"纸箱内有一个被包裹的物品。"}
+{"id":"wb_3913422200315121","j":172,"object":"A","kind":"neither","text":"纸箱内有一只猫。"}
+{"id":"wb_3913422200315121","j":173,"object":"B","kind":"both","text":"纸箱内有气泡膜。"}
+{"id":"wb_3924330662879613","j":174,"object":"A","kind":"both","text":"桌上放着一个杯子。"}
+{"id":"wb_3924330662879613","j":175,"object":"A","kind":"neither","text":"桌上放着一个带绿色图案的黑色杯子。"}
+{"id":"wb_3922532015069329","j":176,"object":"A","kind":"neither","text":"一排别墅屋顶铺着紫色瓦片。"}
+{"id":"wb_3922532015069329","j":177,"object":"B","kind":"neither","text":"前景有一只鸟在围栏前。"}
+{"id":"wb_3922428609003109","j":178,"object":"A","kind":"both","text":"一叠食物放在金属蒸笼上。"}
+{"id":"wb_3922428609003109","j":179,"object":"B","kind":"both","text":"一个塑料桶在地上。"}
+{"id":"wb_3921366246453660","j":180,"object":"A","kind":"both","text":"女人穿着一件上衣。"}
+{"id":"wb_3921366246453660","j":181,"object":"A","kind":"neither","text":"女人穿着一件绿色的连衣裙。"}
+{"id":"wb_3921366246453660","j":182,"object":"B","kind":"neither","text":"背景是雪地。"}
+{"id":"wb_3892471001681378","j":183,"object":"A","kind":"both","text":"栏杆上有花朵。"}
+{"id":"wb_3926837178165089","j":184,"object":"A","kind":"both","text":"一个布料覆盖在展示柜上。"}
+{"id":"wb_3926837178165089","j":185,"object":"B","kind":"neither","text":"玻璃展示柜内有植物。"}
+{"id":"wb_3915659778004796","j":186,"object":"A","kind":"neither","text":"脱皮机被悬挂在户外的树上。"}
+{"id":"wb_3915659778004796","j":187,"object":"B","kind":"both","text":"背景中有一堵墙。"}
+{"id":"wb_3915659778004796","j":188,"object":"B","kind":"neither","text":"背景中有一面玻璃幕墙。"}
+{"id":"wb_3909777102873425","j":189,"object":"A","kind":"neither","text":"卡车后部载有红色袋子。"}
+{"id":"wb_3909777102873425","j":190,"object":"B","kind":"neither","text":"背景中有一个蓝色帐篷。"}
+{"id":"wb_3923844727370142","j":191,"object":"B","kind":"both","text":"窗外可见金属楼梯。"}
+{"id":"wb_3920276699673404","j":192,"object":"A","kind":"both","text":"一个滑雪者在雪坡上。"}
+{"id":"wb_3920276699673404","j":193,"object":"A","kind":"neither","text":"雪板是绿色的。"}
+{"id":"wb_3897445412578570","j":194,"object":"A","kind":"neither","text":"救护车车顶有红色警灯亮着。"}
+{"id":"wb_3897445412578570","j":195,"object":"B","kind":"neither","text":"遮阳篷是绿色的。"}
+{"id":"wb_3895021885226677","j":196,"object":"A","kind":"neither","text":"麦克风在舞台下方。"}
+{"id":"wb_3895021885226677","j":197,"object":"B","kind":"neither","text":"一把吉他呈绿色。"}
+{"id":"wb_3925795313183897","j":198,"object":"B","kind":"both","text":"地上有一只鞋子。"}
+{"id":"vn_1068951","j":199,"object":"A","kind":"neither","text":"American flag is hanging from a pole on the right side of the stage."}
+{"id":"wb_3927500801774327","j":200,"object":"A","kind":"both","text":"列车车窗玻璃位于列车侧面。"}
+{"id":"wb_3927500801774327","j":201,"object":"A","kind":"neither","text":"列车车窗玻璃是金属材质的。"}
+{"id":"wb_3927500801774327","j":202,"object":"B","kind":"both","text":"列车内壁面板上有一个圆形按钮。"}
+{"id":"vn_358074","j":203,"object":"A","kind":"both","text":"A mug sits on a black stool."}
+{"id":"vn_358074","j":204,"object":"B","kind":"neither","text":"A guitar is in the background."}
+{"id":"wb_3926077233903227","j":205,"object":"A","kind":"both","text":"背景有建筑物。"}
+{"id":"wb_3926077233903227","j":206,"object":"A","kind":"neither","text":"背景有绿色的草地。"}
+{"id":"wb_3926077233903227","j":207,"object":"B","kind":"both","text":"新娘穿着婚纱。"}
+{"id":"wb_3926077233903227","j":208,"object":"B","kind":"neither","text":"新娘穿着红色婚纱。"}
+{"id":"wb_3928241078998841","j":209,"object":"A","kind":"both","text":"桌上有一杯饮料。"}
+{"id":"wb_3928241078998841","j":210,"object":"B","kind":"both","text":"桌上有一盆植物。"}
+{"id":"vn_925369","j":211,"object":"A","kind":"neither","text":"Telford magistrates court is a statue."}
+{"id":"vn_925369","j":212,"object":"B","kind":"both","text":"A paper bag is held by person on right."}
+{"id":"vn_925369","j":213,"object":"B","kind":"neither","text":"A glass bottle is held by person on right."}
+{"id":"wb_3903673295820058","j":214,"object":"A","kind":"both","text":"一辆轿车停在路边。"}
+{"id":"wb_3903673295820058","j":215,"object":"A","kind":"neither","text":"一辆红色SUV停在路边。"}
+{"id":"wb_3903673295820058","j":216,"object":"B","kind":"both","text":"前景有金属栏杆。"}
+{"id":"wb_3903673295820058","j":217,"object":"B","kind":"neither","text":"前景有木质围栏。"}
+{"id":"vn_536992","j":218,"object":"A","kind":"both","text":"A boat is on water."}
+{"id":"vn_536992","j":219,"object":"A","kind":"neither","text":"A submarine is on water."}
+{"id":"vn_536992","j":220,"object":"B","kind":"neither","text":"A child wears a helmet."}
+{"id":"wb_3929313495742039","j":221,"object":"A","kind":"neither","text":"一个绿色手袋挂在壁炉旁的钩子上。"}
+{"id":"wb_3929313495742039","j":222,"object":"B","kind":"both","text":"厨房台面上有一个洗洁精瓶。"}
+{"id":"wb_3929313495742039","j":223,"object":"B","kind":"neither","text":"厨房台面上有一个红色洗洁精瓶。"}
+{"id":"wb_3929360094249753","j":224,"object":"A","kind":"both","text":"一名男子手持物品，身穿深色夹克。"}
+{"id":"wb_3929360094249753","j":225,"object":"A","kind":"neither","text":"一名男子手持玻璃杯，身穿深色夹克。"}
+{"id":"wb_3929360094249753","j":226,"object":"B","kind":"both","text":"一辆汽车停在街道右侧。"}
+{"id":"wb_3929360094249753","j":227,"object":"B","kind":"neither","text":"一辆蓝色卡车停在街道右侧。"}
+{"id":"vn_630151","j":228,"object":"A","kind":"both","text":"A gas processing plant is located behind a chain-link fence."}
+{"id":"wb_3922259959813738","j":229,"object":"A","kind":"neither","text":"一辆福田汽车正在行驶在公路上。"}
+{"id":"wb_3922259959813738","j":230,"object":"B","kind":"neither","text":"前景有一台绿色的挖掘机。"}
+{"id":"wb_3884452491088648","j":231,"object":"A","kind":"both","text":"一艘船停泊在水边码头旁。"}
+{"id":"wb_3884452491088648","j":232,"object":"A","kind":"neither","text":"一艘飞机停泊在水边码头旁。"}
+{"id":"wb_3884452491088648","j":233,"object":"B","kind":"neither","text":"背景中有树木。"}
+{"id":"wb_3900867054742844","j":234,"object":"A","kind":"neither","text":"一台平板电视放在桌上。"}
+{"id":"wb_3900867054742844","j":235,"object":"B","kind":"both","text":"桌上有一个杯子。"}
+{"id":"wb_3900867054742844","j":236,"object":"B","kind":"neither","text":"桌上有一个绿色杯子。"}
+{"id":"wb_3926237686543425","j":237,"object":"A","kind":"both","text":"一瓶娃哈哈奶茶瓶身可见。"}
+{"id":"wb_3926237686543425","j":238,"object":"B","kind":"both","text":"前景有一个小瓶。"}
+{"id":"wb_3922974979584334","j":239,"object":"A","kind":"neither","text":"一只毛茸茸的黑色猫坐在木地板上。"}
+{"id":"wb_3922974979584334","j":240,"object":"B","kind":"neither","text":"左侧有一朵蓝色玫瑰花。"}
+{"id":"wb_3923487611393445","j":241,"object":"A","kind":"both","text":"蟹壳内有物质。"}
+{"id":"wb_3923487611393445","j":242,"object":"B","kind":"neither","text":"盘子是纯白色背景。"}
+{"id":"wb_3897240010023386","j":243,"object":"A","kind":"neither","text":"绿色桌布上放着多只手表。"}
+{"id":"wb_3921003845460857","j":244,"object":"A","kind":"both","text":"数字显示屏显示列车的速度和温度。"}
+{"id":"wb_3921003845460857","j":245,"object":"A","kind":"neither","text":"数字显示屏显示列车的座位数量和乘客人数。"}
+{"id":"wb_3921003845460857","j":246,"object":"B","kind":"neither","text":"显示屏上有红色坐着乘客图标。"}
+{"id":"wb_3921342996581634","j":247,"object":"A","kind":"both","text":"牛百叶铺在纸板上。"}
+{"id":"wb_3921342996581634","j":248,"object":"B","kind":"both","text":"背景有箱子。"}
+{"id":"wb_3930184425687596","j":249,"object":"A","kind":"both","text":"一辆跑车与另一辆跑车停在湿漉漉街道上。"}
+{"id":"wb_3930184425687596","j":250,"object":"A","kind":"neither","text":"一辆绿色摩托车与一辆蓝色卡车停在湿漉漉街道上。"}
+{"id":"wb_3930184425687596","j":251,"object":"B","kind":"neither","text":"背景中有一座红色柱式建筑。"}
+{"id":"wb_3925161134421625","j":252,"object":"A","kind":"both","text":"一台电脑在桌面上。"}
+{"id":"wb_3925161134421625","j":253,"object":"A","kind":"neither","text":"一台平板电脑在桌面上。"}
+{"id":"wb_3925161134421625","j":254,"object":"B","kind":"neither","text":"桌子左侧有一盆植物。"}
+{"id":"wb_3920640065249851","j":255,"object":"A","kind":"both","text":"一名男子佩戴挂绳和证件牌。"}
+{"id":"wb_3920640065249851","j":256,"object":"A","kind":"neither","text":"一名男子佩戴挂绳但无证件牌，且挂绳为绿色。"}
+{"id":"wb_3920640065249851","j":257,"object":"B","kind":"both","text":"男子肩上背着一个背包。"}
+{"id":"wb_3920640065249851","j":258,"object":"B","kind":"neither","text":"男子肩上背着一个透明背包。"}
+{"id":"wb_3927497026081215","j":259,"object":"A","kind":"both","text":"车窗玻璃位于列车车厢上。"}
+{"id":"wb_3927497026081215","j":260,"object":"A","kind":"neither","text":"车窗玻璃是金属材质的。"}
+{"id":"wb_3927497026081215","j":261,"object":"B","kind":"both","text":"窗外田野可见，位于窗前。"}
+{"id":"wb_3927497026081215","j":262,"object":"B","kind":"neither","text":"窗外田野呈紫色，有冰雪覆盖。"}
+{"id":"wb_3927996065083962","j":263,"object":"A","kind":"both","text":"地板靠近桌子处有痕迹。"}
+{"id":"wb_3927996065083962","j":264,"object":"B","kind":"both","text":"一把带轮办公椅在左侧。"}
+{"id":"wb_3922214061356136","j":265,"object":"A","kind":"neither","text":"一辆汽车漂浮在水面上。"}
+{"id":"wb_3922214061356136","j":266,"object":"B","kind":"neither","text":"人行道旁有塑料椅子。"}
+{"id":"vn_771875","j":267,"object":"B","kind":"neither","text":"A red ribbon is present in the scene."}
+{"id":"wb_3922957384716216","j":268,"object":"A","kind":"neither","text":"人穿着一件绿色T恤。"}
+{"id":"wb_3922957384716216","j":269,"object":"B","kind":"both","text":"人戴着一顶棒球帽。"}
+{"id":"wb_3922957384716216","j":270,"object":"B","kind":"neither","text":"人戴着一顶红色棒球帽。"}
+{"id":"vn_634703","j":271,"object":"B","kind":"neither","text":"The tree trunk has silver bark."}
+{"id":"wb_3880549682571274","j":272,"object":"A","kind":"both","text":"男人穿着一件夹克。"}
+{"id":"wb_3880549682571274","j":273,"object":"A","kind":"neither","text":"男人穿着一件绿色夹克。"}
+{"id":"wb_3880549682571274","j":274,"object":"B","kind":"both","text":"男人围着一条围巾。"}
+{"id":"wb_3880549682571274","j":275,"object":"B","kind":"neither","text":"男人围着一条彩虹色围巾。"}
+{"id":"wb_3881863304863267","j":276,"object":"A","kind":"both","text":"白色杯子放在桌子上。"}
+{"id":"wb_3881863304863267","j":277,"object":"A","kind":"neither","text":"白色杯子装有咖啡豆。"}
+{"id":"vn_661819","j":278,"object":"A","kind":"both","text":"A tennis ball is in the air."}
+{"id":"vn_661819","j":279,"object":"A","kind":"neither","text":"A soccer ball is in the air."}
+{"id":"vn_661819","j":280,"object":"B","kind":"both","text":"A cap is on the head."}
+{"id":"wb_3930427082942167","j":281,"object":"A","kind":"both","text":"地上有一个水果。"}
+{"id":"wb_3930427082942167","j":282,"object":"A","kind":"neither","text":"地上有一个绿色的梨。"}
+{"id":"wb_3915172819645057","j":283,"object":"A","kind":"both","text":"背景有多台健身器材排列整齐。"}
+{"id":"wb_3915172819645057","j":284,"object":"A","kind":"neither","text":"背景有多台游泳池浮板排列整齐。"}
+{"id":"wb_3915172819645057","j":285,"object":"B","kind":"neither","text":"跑步机上覆盖着金属板。"}
+{"id":"wb_3868887198039375","j":286,"object":"A","kind":"both","text":"一架小型飞机，尾翼和机身可见。"}
+{"id":"wb_3868887198039375","j":287,"object":"A","kind":"neither","text":"一架大型客机，尾翼和机身不可见。"}
+{"id":"wb_3868887198039375","j":288,"object":"B","kind":"both","text":"前景有一辆红色消防车。"}
+{"id":"wb_3868887198039375","j":289,"object":"B","kind":"neither","text":"前景有一辆绿色警车。"}
+{"id":"wb_3924650268341275","j":290,"object":"A","kind":"neither","text":"湖景房位于沙漠边缘。"}
+{"id":"wb_3924650268341275","j":291,"object":"B","kind":"both","text":"前景有栏杆。"}
+{"id":"wb_3924650268341275","j":292,"object":"B","kind":"neither","text":"前景有椅子。"}
+{"id":"wb_3892013046434776","j":293,"object":"A","kind":"both","text":"地板上靠近婴儿车。"}
+{"id":"wb_3892013046434776","j":294,"object":"A","kind":"neither","text":"地板上靠近餐桌。"}
+{"id":"wb_3892013046434776","j":295,"object":"B","kind":"both","text":"一个婴儿车挂着一个白色袋子。"}
+{"id":"wb_3892013046434776","j":296,"object":"B","kind":"neither","text":"一个婴儿车挂着一个黑色袋子。"}
+{"id":"vn_532272","j":297,"object":"A","kind":"both","text":"A statue is located in the photo."}
+{"id":"vn_532272","j":298,"object":"A","kind":"neither","text":"The statue is silver."}
+{"id":"wb_3929441983810727","j":299,"object":"A","kind":"neither","text":"金属滤网内盛有气态物质。"}
+{"id":"wb_3912235967747495","j":300,"object":"A","kind":"both","text":"水体位于山谷之间。"}
+{"id":"wb_3912235967747495","j":301,"object":"A","kind":"neither","text":"水体已完全干涸。"}
+{"id":"wb_3912235967747495","j":302,"object":"B","kind":"both","text":"前景有岩石 formations。"}
+{"id":"wb_3912235967747495","j":303,"object":"B","kind":"neither","text":"前景有金属雕塑。"}
+{"id":"wb_3884902690715994","j":304,"object":"A","kind":"both","text":"一个帽子放在蓝色被子上。"}
+{"id":"wb_3884902690715994","j":305,"object":"A","kind":"neither","text":"一个玩具熊放在蓝色被子上。"}
+{"id":"wb_3884902690715994","j":306,"object":"B","kind":"neither","text":"地板铺着瓷砖。"}
+{"id":"wb_3877113800932772","j":307,"object":"B","kind":"neither","text":"路边停着蓝色的集装箱。"}
+{"id":"wb_3922884152369201","j":308,"object":"B","kind":"both","text":"推土机的铲刀是金属的。"}
+{"id":"wb_3922884152369201","j":309,"object":"B","kind":"neither","text":"推土机的铲刀是木质的。"}
+{"id":"vn_208806","j":310,"object":"A","kind":"both","text":"A piano sits beside the performer."}
+{"id":"vn_208806","j":311,"object":"A","kind":"neither","text":"A drum sits beside the performer."}
+{"id":"vn_208806","j":312,"object":"B","kind":"both","text":"A microphone is held by a stand."}
+{"id":"vn_208806","j":313,"object":"B","kind":"neither","text":"A microphone is held by a chair."}
+{"id":"wb_3878726288585112","j":314,"object":"A","kind":"both","text":"敦煌莫高窟的崖壁建筑位于甘肃省。"}
+{"id":"wb_3878726288585112","j":315,"object":"A","kind":"neither","text":"敦煌莫高窟的崖壁建筑是水下建筑。"}
+{"id":"wb_3913745564544358","j":316,"object":"A","kind":"both","text":"一个购物车停在玻璃门前右侧。"}
+{"id":"wb_3913745564544358","j":317,"object":"B","kind":"both","text":"一个霓虹灯在玻璃窗上显示。"}
+{"id":"vn_1003782","j":318,"object":"A","kind":"both","text":"Tidal Bay has a horse."}
+{"id":"vn_1003782","j":319,"object":"A","kind":"neither","text":"Tidal Bay has a zebra."}
+{"id":"vn_1003782","j":320,"object":"B","kind":"both","text":"There is a fence in the background."}
+{"id":"wb_3913052346971269","j":321,"object":"A","kind":"both","text":"一位穿红色衬衫的女士佩戴绶带。"}
+{"id":"wb_3913052346971269","j":322,"object":"A","kind":"neither","text":"一位穿红色衬衫的女士佩戴绿色绶带。"}
+{"id":"wb_3922101851143017","j":323,"object":"A","kind":"neither","text":"一辆红色摩托车停在右侧路边。"}
+{"id":"wb_3922101851143017","j":324,"object":"B","kind":"both","text":"一个纸箱放在小推车旁。"}
+{"id":"vn_218275","j":325,"object":"A","kind":"neither","text":"A tennis racket is hanging on the wall."}
+{"id":"vn_218275","j":326,"object":"B","kind":"both","text":"A spectator is standing in the crowd."}
+{"id":"vn_218275","j":327,"object":"B","kind":"neither","text":"A spectator is wearing a green jacket."}
+{"id":"wb_3911984309629003","j":328,"object":"A","kind":"both","text":"屋顶装饰物位于建筑物的顶部。"}
+{"id":"wb_3911984309629003","j":329,"object":"A","kind":"neither","text":"屋顶装饰物是悬挂的风铃。"}
+{"id":"wb_3911984309629003","j":330,"object":"B","kind":"both","text":"背景有屋顶瓦片。"}
+{"id":"wb_3911984309629003","j":331,"object":"B","kind":"neither","text":"背景屋顶瓦片是绿色的。"}
+{"id":"wb_3896370198901788","j":332,"object":"A","kind":"neither","text":"大触摸屏显示一个旋转的三角形。"}
+{"id":"wb_3896370198901788","j":333,"object":"B","kind":"neither","text":"背景中有一根金色柱子。"}
+{"id":"wb_3929502239804242","j":334,"object":"A","kind":"neither","text":"一个空玻璃杯置于不锈钢水槽中。"}
+{"id":"vn_1269095","j":335,"object":"A","kind":"neither","text":"A car is flying in the sky."}
+{"id":"vn_1269095","j":336,"object":"B","kind":"both","text":"A metal trash can stands upright near the wreckage."}
+{"id":"wb_3917514633537643","j":337,"object":"A","kind":"both","text":"一辆车停在街道旁。"}
+{"id":"wb_3917514633537643","j":338,"object":"A","kind":"neither","text":"一辆红色摩托车停在街道旁。"}
+{"id":"wb_3917514633537643","j":339,"object":"B","kind":"both","text":"路灯杆立在路边。"}
+{"id":"wb_3917514633537643","j":340,"object":"B","kind":"neither","text":"路灯杆是红色的。"}
+{"id":"vn_195469","j":341,"object":"A","kind":"neither","text":"A round stone monument stands in the foreground."}
+{"id":"wb_3928619304721839","j":342,"object":"A","kind":"neither","text":"白色墙壁上有一个圆形的装饰物。"}
+{"id":"wb_3928619304721839","j":343,"object":"B","kind":"both","text":"背景中有一座高楼。"}
+{"id":"wb_3928619304721839","j":344,"object":"B","kind":"neither","text":"背景中有一座小木屋。"}
+{"id":"wb_3905009210657761","j":345,"object":"A","kind":"both","text":"山坡和沟壑位于该地区。"}
+{"id":"wb_3905009210657761","j":346,"object":"A","kind":"neither","text":"山坡和沟壑被冰雪完全覆盖。"}
+{"id":"wb_3924663379454354","j":347,"object":"A","kind":"both","text":"一堆水果堆在水果摊上。"}
+{"id":"wb_3924663379454354","j":348,"object":"A","kind":"neither","text":"一堆香蕉堆在水果摊上。"}
+{"id":"wb_3924663379454354","j":349,"object":"B","kind":"both","text":"水果摊上铺着桌布。"}
+{"id":"wb_3890245860397047","j":350,"object":"A","kind":"both","text":"绿色车厢侧面装有设备。"}
+{"id":"wb_3890245860397047","j":351,"object":"A","kind":"neither","text":"绿色车厢侧面装有彩色风力发电机。"}
+{"id":"wb_3890245860397047","j":352,"object":"B","kind":"neither","text":"白色金属栅栏被玻璃幕墙取代。"}
+{"id":"vn_554868","j":353,"object":"B","kind":"neither","text":"A bush is in the foreground."}
+{"id":"vn_296738","j":354,"object":"A","kind":"neither","text":"California Chrome runs on concrete near a building."}
+{"id":"vn_296738","j":355,"object":"B","kind":"both","text":"A tent stands behind the crowd."}
+{"id":"wb_3925068243312040","j":356,"object":"A","kind":"both","text":"一辆车在左侧。"}
+{"id":"wb_3925068243312040","j":357,"object":"A","kind":"neither","text":"一辆绿色自行车在左侧。"}
+{"id":"wb_3925068243312040","j":358,"object":"B","kind":"neither","text":"背景是水域。"}
+{"id":"wb_3922450246791507","j":359,"object":"A","kind":"both","text":"人们坐在沙发上。"}
+{"id":"wb_3922450246791507","j":360,"object":"A","kind":"neither","text":"人们坐在椅子上。"}
+{"id":"wb_3922450246791507","j":361,"object":"B","kind":"both","text":"一个女人围着一条围巾。"}
+{"id":"vn_300944","j":362,"object":"A","kind":"neither","text":"A flying drone hovers above the tracks."}
+{"id":"vn_1180311","j":363,"object":"A","kind":"neither","text":"Drums are hanging on the wall behind the people."}
+{"id":"vn_1180311","j":364,"object":"B","kind":"both","text":"Trees are visible in the background."}
+{"id":"vn_1180311","j":365,"object":"B","kind":"neither","text":"Trees in the background have no leaves."}
+{"id":"vn_147544","j":366,"object":"A","kind":"neither","text":"A tennis racket is lying on the ground."}
+{"id":"vn_147544","j":367,"object":"B","kind":"both","text":"A visor is worn by the player on the right."}
+{"id":"wb_3920980332212111","j":368,"object":"A","kind":"neither","text":"一位女士正在驾驶汽车。"}
+{"id":"wb_3920980332212111","j":369,"object":"B","kind":"neither","text":"轮椅是绿色的。"}
+{"id":"vn_994578","j":370,"object":"A","kind":"neither","text":"Landon Donovan is wearing a green jersey."}
+{"id":"vn_994578","j":371,"object":"B","kind":"neither","text":"The person on the right is wearing a hat."}
+{"id":"wb_3926207063846527","j":372,"object":"A","kind":"neither","text":"一辆红色卡车停在路边。"}
+{"id":"wb_3926207063846527","j":373,"object":"B","kind":"both","text":"一个人站在车旁。"}
+{"id":"wb_3926207063846527","j":374,"object":"B","kind":"neither","text":"一个人穿着绿色外套站在车旁。"}
+{"id":"wb_3918855635982344","j":375,"object":"A","kind":"both","text":"一辆汽车在湿滑路面上行驶。"}
+{"id":"wb_3918855635982344","j":376,"object":"A","kind":"neither","text":"一辆红色卡车在湿滑路面上行驶。"}
+{"id":"wb_3918855635982344","j":377,"object":"B","kind":"both","text":"一个骑自行车的人带着覆盖物。"}
+{"id":"wb_3918855635982344","j":378,"object":"B","kind":"neither","text":"一个骑自行车的人带着绿色覆盖物。"}
+{"id":"wb_3911292240787118","j":379,"object":"A","kind":"both","text":"一个碗在男人手中。"}
+{"id":"wb_3911292240787118","j":380,"object":"A","kind":"neither","text":"一个玻璃杯在男人手中。"}
+{"id":"vn_900771","j":381,"object":"A","kind":"both","text":"A woman is dancing in an outfit."}
+{"id":"vn_900771","j":382,"object":"A","kind":"neither","text":"A woman is dancing in a blue outfit."}
+{"id":"vn_900771","j":383,"object":"B","kind":"both","text":"A drum is behind the dancer."}
+{"id":"vn_900771","j":384,"object":"B","kind":"neither","text":"A guitar is behind the dancer."}
+{"id":"wb_3911253468122463","j":385,"object":"A","kind":"both","text":"一个男人坐在室内。"}
+{"id":"wb_3911253468122463","j":386,"object":"A","kind":"neither","text":"一个男人坐在户外。"}
+{"id":"wb_3911253468122463","j":387,"object":"B","kind":"both","text":"背景有一盆植物。"}
+{"id":"wb_3911253468122463","j":388,"object":"B","kind":"neither","text":"背景有一盆金色植物。"}
+{"id":"vn_1161408","j":389,"object":"A","kind":"neither","text":"Performers carry glass bottles in front of the wall."}
+{"id":"wb_3920769195385227","j":390,"object":"A","kind":"both","text":"一只手拿着一个糖果。"}
+{"id":"wb_3920769195385227","j":391,"object":"B","kind":"both","text":"背景有一个盒子。"}
+{"id":"wb_3771321424968795","j":392,"object":"A","kind":"both","text":"一位女士戴着项链。"}
+{"id":"wb_3771321424968795","j":393,"object":"B","kind":"both","text":"她穿着一件西装外套。"}
+{"id":"wb_3771321424968795","j":394,"object":"B","kind":"neither","text":"她穿着一件红色西装外套。"}
+{"id":"vn_334810","j":395,"object":"A","kind":"both","text":"Arizona Cardinals cheerleaders perform at a stadium event."}
+{"id":"vn_334810","j":396,"object":"A","kind":"neither","text":"Arizona Cardinals cheerleaders wear gold tops with red trim."}
+{"id":"vn_334810","j":397,"object":"B","kind":"neither","text":"A blue ball is on the field."}
+{"id":"wb_3929072406792392","j":398,"object":"B","kind":"neither","text":"一个背着背包的人坐在桥下。"}
+{"id":"wb_3896400460395342","j":399,"object":"A","kind":"neither","text":"一辆蓝色警用面包车载着士兵在街道上行驶。"}
+{"id":"wb_3896400460395342","j":400,"object":"B","kind":"both","text":"背景有一个大型体育场。"}
+{"id":"wb_3917796804822591","j":401,"object":"A","kind":"both","text":"两人共同持有某物。"}
+{"id":"wb_3917796804822591","j":402,"object":"B","kind":"neither","text":"身后有一根红色混凝土柱子。"}
+{"id":"wb_3920024790034641","j":403,"object":"A","kind":"both","text":"一张画被展示在纸上。"}
+{"id":"vn_487710","j":404,"object":"B","kind":"neither","text":"A river flows behind the fog."}
+{"id":"wb_3921517442353321","j":405,"object":"A","kind":"both","text":"隧道内有火。"}
+{"id":"wb_3921517442353321","j":406,"object":"B","kind":"both","text":"水平金属条位于照片前景。"}
+{"id":"wb_3921517442353321","j":407,"object":"B","kind":"neither","text":"水平金属条是绿色的。"}
+{"id":"wb_3877337013639815","j":408,"object":"A","kind":"both","text":"多辆汽车排成一列。"}
+{"id":"wb_3877337013639815","j":409,"object":"A","kind":"neither","text":"多辆自行车排成一列。"}
+{"id":"wb_3877337013639815","j":410,"object":"B","kind":"both","text":"一个灭火器在沙地上。"}
+{"id":"vn_716183","j":411,"object":"A","kind":"both","text":"Novak Djokovic is playing tennis."}
+{"id":"vn_716183","j":412,"object":"A","kind":"neither","text":"Novak Djokovic is wearing a blue cap."}
+{"id":"vn_716183","j":413,"object":"B","kind":"both","text":"A wristband is worn on the wrist."}
+{"id":"vn_716183","j":414,"object":"B","kind":"neither","text":"A wristband is worn on the ankle."}
+{"id":"vn_1671044","j":415,"object":"A","kind":"both","text":"A tablet is displaying a screen."}
+{"id":"vn_1671044","j":416,"object":"A","kind":"neither","text":"A tablet is displaying a video."}
+{"id":"vn_1671044","j":417,"object":"B","kind":"both","text":"A steering wheel is in front of the driver."}
+{"id":"wb_3885797248081254","j":418,"object":"A","kind":"neither","text":"一辆飞机停在路边靠近地上的人。"}
+{"id":"wb_3885797248081254","j":419,"object":"B","kind":"both","text":"一辆卡车在道路右侧。"}
+{"id":"wb_3885797248081254","j":420,"object":"B","kind":"neither","text":"一辆绿色摩托车在道路右侧。"}
+{"id":"wb_3912643654276834","j":421,"object":"B","kind":"both","text":"一扇金属门贴着海报。"}
+{"id":"vn_983182","j":422,"object":"A","kind":"neither","text":"A worker is watering plants."}
+{"id":"vn_983182","j":423,"object":"B","kind":"neither","text":"A tree has red leaves in the sunlight."}
+{"id":"wb_3916265363818900","j":424,"object":"A","kind":"both","text":"一只鸟在地面被棍子挑起。"}
+{"id":"wb_3916265363818900","j":425,"object":"A","kind":"neither","text":"一只鸟在树上被棍子挑起。"}
+{"id":"wb_3916265363818900","j":426,"object":"B","kind":"neither","text":"背景中有一个塑料桶。"}
+{"id":"wb_3919580613657649","j":427,"object":"A","kind":"neither","text":"一只黑白斑点狗在人怀里。"}
+{"id":"wb_3919580613657649","j":428,"object":"B","kind":"both","text":"一顶宽边帽戴在头上。"}
+{"id":"wb_3919580613657649","j":429,"object":"B","kind":"neither","text":"一顶绿色窄边帽戴在头上。"}
+{"id":"wb_3921748653765162","j":430,"object":"B","kind":"neither","text":"背景有一棵南瓜灯。"}
+{"id":"vn_453220","j":431,"object":"A","kind":"both","text":"Brian Fallon is playing guitar on stage at Coachella."}
+{"id":"vn_453220","j":432,"object":"A","kind":"neither","text":"Brian Fallon is playing piano on stage at Coachella."}
+{"id":"vn_453220","j":433,"object":"B","kind":"both","text":"A large speaker is on stage."}
+{"id":"vn_453220","j":434,"object":"B","kind":"neither","text":"A small white speaker is on stage."}
+{"id":"vn_164387","j":435,"object":"A","kind":"both","text":"A dog stands on a sloped rooftop."}
+{"id":"wb_3914154198501569","j":436,"object":"A","kind":"both","text":"一条绳栏在售票台前。"}
+{"id":"wb_3914154198501569","j":437,"object":"B","kind":"neither","text":"背景有一面彩虹墙。"}
+{"id":"vn_216944","j":438,"object":"A","kind":"both","text":"Rob Bironas is wearing a white jersey."}
+{"id":"vn_216944","j":439,"object":"A","kind":"neither","text":"Rob Bironas is wearing a black jersey."}
+{"id":"vn_216944","j":440,"object":"B","kind":"both","text":"A padded cylinder stands behind the person."}
+{"id":"vn_216944","j":441,"object":"B","kind":"neither","text":"A wooden box stands behind the person."}
+{"id":"wb_3914468486353367","j":442,"object":"A","kind":"neither","text":"一位女士穿着黑色西装。"}
+{"id":"wb_3914468486353367","j":443,"object":"B","kind":"neither","text":"两个假人穿着西装。"}
+{"id":"wb_3927573278972722","j":444,"object":"B","kind":"both","text":"沙地上有物体。"}
+{"id":"wb_3927573278972722","j":445,"object":"B","kind":"neither","text":"沙地上有水洼。"}
+{"id":"wb_3911549158168040","j":446,"object":"A","kind":"both","text":"一个大型会议桌在房间中央。"}
+{"id":"wb_3917751057884456","j":447,"object":"B","kind":"both","text":"远处有一个机场控制塔。"}
+{"id":"wb_3917751057884456","j":448,"object":"B","kind":"neither","text":"远处的塔台呈绿色。"}
+{"id":"vn_152051","j":449,"object":"A","kind":"both","text":"A podium stands in front of the speaker."}
+{"id":"vn_152051","j":450,"object":"A","kind":"neither","text":"A chair stands in front of the speaker."}
+{"id":"vn_861889","j":451,"object":"A","kind":"neither","text":"A tree is floating in the sky above the house."}
+{"id":"vn_861889","j":452,"object":"B","kind":"both","text":"A trash bin sits on the left side of the steps."}
+{"id":"vn_974029","j":453,"object":"A","kind":"both","text":"A road runs across the hillside."}
+{"id":"vn_974029","j":454,"object":"A","kind":"neither","text":"A road spirals downward through the valley."}
+{"id":"vn_974029","j":455,"object":"B","kind":"both","text":"A tree is on the right hilltop."}
+{"id":"wb_3914134506222970","j":456,"object":"B","kind":"neither","text":"树上有装饰灯，但它们是闪烁的。"}
+{"id":"vn_1215009","j":457,"object":"A","kind":"neither","text":"The National Liberal Club in Westminster is located in Manhattan."}
+{"id":"vn_1215009","j":458,"object":"B","kind":"both","text":"A man in a dark suit is behind the speaker."}
+{"id":"vn_1215009","j":459,"object":"B","kind":"neither","text":"A woman in a light dress is behind the speaker."}
+{"id":"wb_3915922312275423","j":460,"object":"A","kind":"both","text":"一只棕熊位于墙角。"}
+{"id":"wb_3915922312275423","j":461,"object":"A","kind":"neither","text":"一只棕熊漂浮在空中。"}
+{"id":"vn_311198","j":462,"object":"A","kind":"both","text":"Bicyclists ride on the paved path."}
+{"id":"vn_311198","j":463,"object":"A","kind":"neither","text":"A red motorcycle rides on the grassy field."}
+{"id":"wb_3913013582636444","j":464,"object":"A","kind":"neither","text":"一个书本在男人面前。"}
+{"id":"wb_3913013582636444","j":465,"object":"B","kind":"neither","text":"背景是一扇玻璃门。"}
+{"id":"wb_3920319196311891","j":466,"object":"B","kind":"neither","text":"水龙头正在喷洒泡沫。"}
+{"id":"vn_569648","j":467,"object":"A","kind":"both","text":"A tie is worn by the man in the center."}
+{"id":"vn_569648","j":468,"object":"A","kind":"neither","text":"A green scarf is worn by the man in the center."}
+{"id":"vn_569648","j":469,"object":"B","kind":"both","text":"A bottle sits on the table in front of the man."}
+{"id":"vn_569648","j":470,"object":"B","kind":"neither","text":"A plate of food sits on the table in front of the man."}
+{"id":"wb_3925106113820514","j":471,"object":"A","kind":"both","text":"一艘货船在海上航行。"}
+{"id":"wb_3925106113820514","j":472,"object":"A","kind":"neither","text":"一艘绿色客轮在海上航行。"}
+{"id":"wb_3925106113820514","j":473,"object":"B","kind":"neither","text":"天空中有热气球。"}
+{"id":"vn_1065163","j":474,"object":"A","kind":"neither","text":"Two men stand on a sandy beach with a tent and a water bottle."}
+{"id":"vn_1065163","j":475,"object":"B","kind":"both","text":"A large boulder sits in the foreground."}
+{"id":"vn_1065163","j":476,"object":"B","kind":"neither","text":"A small red rock sits in the foreground."}
+{"id":"wb_3928656424081069","j":477,"object":"A","kind":"neither","text":"板材区有水和蒸汽。"}
+{"id":"wb_3928656424081069","j":478,"object":"B","kind":"neither","text":"右上角有盛开的花朵。"}
+{"id":"vn_1227072","j":479,"object":"A","kind":"both","text":"Several bottles stand on a metal surface."}
+{"id":"vn_1227072","j":480,"object":"A","kind":"neither","text":"Several green glass bottles stand on a metal surface."}
+{"id":"vn_1227072","j":481,"object":"B","kind":"neither","text":"A man wears a red lab coat."}
+{"id":"vn_277488","j":482,"object":"A","kind":"both","text":"A lighthouse stands tall near green grass."}
+{"id":"vn_277488","j":483,"object":"A","kind":"neither","text":"A wooden cabin stands tall near green grass."}
+{"id":"wb_3782931878916680","j":484,"object":"A","kind":"both","text":"一条地毯铺在地面。"}
+{"id":"wb_3782931878916680","j":485,"object":"B","kind":"both","text":"背景有一座建筑。"}
+{"id":"wb_3782931878916680","j":486,"object":"B","kind":"neither","text":"背景有一座飞机。"}
+{"id":"vn_55914","j":487,"object":"A","kind":"neither","text":"An armored car is in a parking garage."}
+{"id":"vn_55914","j":488,"object":"B","kind":"both","text":"A door is on the left building."}
+{"id":"vn_1048802","j":489,"object":"A","kind":"both","text":"Television is placed on a stand."}
+{"id":"vn_1048802","j":490,"object":"B","kind":"neither","text":"Bean bag is floating in the air."}
+{"id":"vn_415174","j":491,"object":"A","kind":"both","text":"A bow tie is worn around the neck."}
+{"id":"vn_415174","j":492,"object":"A","kind":"neither","text":"A scarf is worn around the neck."}
+{"id":"vn_415174","j":493,"object":"B","kind":"both","text":"An envelope is held in the hand."}
+{"id":"vn_629087","j":494,"object":"B","kind":"neither","text":"Motorcycles are parked on the pier."}
+{"id":"vn_320076","j":495,"object":"A","kind":"both","text":"Ohio Gov John Kasich is speaking at a rally."}
+{"id":"vn_320076","j":496,"object":"B","kind":"both","text":"The woman in the foreground is wearing a shirt."}
+{"id":"vn_320076","j":497,"object":"B","kind":"neither","text":"The woman in the foreground is wearing a green dress."}
+{"id":"vn_678050","j":498,"object":"A","kind":"neither","text":"A tennis racket is hanging on the wall."}
+{"id":"vn_678050","j":499,"object":"B","kind":"both","text":"A headband is on his head."}
+{"id":"vn_678050","j":500,"object":"B","kind":"neither","text":"A blue scarf is on his head."}
+{"id":"wb_3923258598480340","j":501,"object":"A","kind":"neither","text":"一个金属钟表在玻璃柜中展示。"}
+{"id":"wb_3919742991242604","j":502,"object":"A","kind":"both","text":"几只动物在砖地上休息。"}
+{"id":"wb_3919742991242604","j":503,"object":"A","kind":"neither","text":"几只鸟在砖地上休息。"}
+{"id":"wb_3919742991242604","j":504,"object":"B","kind":"both","text":"一个水桶放在笼子旁边。"}
+{"id":"vn_157683","j":505,"object":"A","kind":"neither","text":"A bird sits on pavement near two men."}
+{"id":"vn_157683","j":506,"object":"B","kind":"neither","text":"A stone bear statue is floating in the air."}
+{"id":"vn_1156335","j":507,"object":"A","kind":"both","text":"A jet is parked on the tarmac."}
+{"id":"vn_1156335","j":508,"object":"A","kind":"neither","text":"A rocket is parked on the tarmac."}
+{"id":"vn_1156335","j":509,"object":"B","kind":"neither","text":"A tree is behind the jet."}
+{"id":"vn_405523","j":510,"object":"A","kind":"neither","text":"A blue helicopter is mounted on a stand at the DJI booth."}
+{"id":"vn_405523","j":511,"object":"B","kind":"both","text":"A person wearing glasses is in the foreground."}
+{"id":"vn_1279111","j":512,"object":"A","kind":"neither","text":"A golf club is lying on the ground."}
+{"id":"vn_1279111","j":513,"object":"B","kind":"both","text":"A golf cap is worn on the head."}
+{"id":"vn_557447","j":514,"object":"A","kind":"both","text":"A microphone is visible in the photo."}
+{"id":"vn_557447","j":515,"object":"A","kind":"neither","text":"A microphone is mounted on a wall."}
+{"id":"vn_225473","j":516,"object":"A","kind":"both","text":"A ship is in the water."}
+{"id":"vn_225473","j":517,"object":"A","kind":"neither","text":"A ship is flying in the sky."}
+{"id":"vn_225473","j":518,"object":"B","kind":"neither","text":"An orange life raft is on land."}
+{"id":"wb_3899058173422238","j":519,"object":"A","kind":"both","text":"一个男人坐在地铁座位上。"}
+{"id":"vn_1195189","j":520,"object":"A","kind":"both","text":"Mitch McConnell is walking in the Senate."}
+{"id":"vn_1195189","j":521,"object":"A","kind":"neither","text":"Mitch McConnell is sitting in a courtroom."}
+{"id":"wb_3919687567625014","j":522,"object":"A","kind":"neither","text":"花园里有三座玻璃雕塑。"}
+{"id":"wb_3919687567625014","j":523,"object":"B","kind":"both","text":"走廊尽头有一扇门。"}
+{"id":"vn_192972","j":524,"object":"A","kind":"both","text":"A guitar is held by a person."}
+{"id":"vn_192972","j":525,"object":"A","kind":"neither","text":"A drum is held by a person."}
+{"id":"vn_192972","j":526,"object":"B","kind":"neither","text":"A microphone stand is on top of the guitar."}
+{"id":"vn_1452520","j":527,"object":"A","kind":"both","text":"A vehicle sits on road near fence."}
+{"id":"vn_1452520","j":528,"object":"A","kind":"neither","text":"A bicycle is parked on road near fence."}
+{"id":"vn_1452520","j":529,"object":"B","kind":"both","text":"A metal fence runs along side road."}
+{"id":"wb_3914452463989568","j":530,"object":"A","kind":"both","text":"一架飞机停在湿地上。"}
+{"id":"wb_3914452463989568","j":531,"object":"A","kind":"neither","text":"一架绿白相间的飞机停在湿地上。"}
+{"id":"wb_3914452463989568","j":532,"object":"B","kind":"both","text":"几名工作人员站在飞机旁。"}
+{"id":"vn_1273809","j":533,"object":"A","kind":"neither","text":"A bouquet of yellow daisies sits on the coffin."}
+{"id":"vn_406891","j":534,"object":"A","kind":"both","text":"A car is beside the man."}
+{"id":"vn_406891","j":535,"object":"A","kind":"neither","text":"A bicycle is beside the man."}
+{"id":"vn_406891","j":536,"object":"B","kind":"neither","text":"A red sports car is in the background."}
+{"id":"wb_3929041704465713","j":537,"object":"B","kind":"both","text":"一个盒子在桌上。"}
+{"id":"wb_3875302273310525","j":538,"object":"A","kind":"neither","text":"一辆蓝色卡车停在满是碎石的街道上。"}
+{"id":"wb_3875302273310525","j":539,"object":"B","kind":"both","text":"左侧街道旁有一个长方形物体。"}
+{"id":"wb_3915278515451022","j":540,"object":"B","kind":"neither","text":"铜牛呈绿色。"}
+{"id":"wb_3895750096193438","j":541,"object":"A","kind":"both","text":"一个戴墨镜的男人穿着西装站在户外。"}
+{"id":"wb_3895750096193438","j":542,"object":"A","kind":"neither","text":"一个戴墨镜的男人穿着西装站在游泳池里。"}
+{"id":"wb_3895750096193438","j":543,"object":"B","kind":"neither","text":"装饰拱门上有红色花朵。"}
+{"id":"vn_472677","j":544,"object":"A","kind":"both","text":"A Porsche car is parked with its hood open."}
+{"id":"vn_472677","j":545,"object":"A","kind":"neither","text":"A Ferrari car is parked with its hood closed."}
+{"id":"wb_3910635420697476","j":546,"object":"A","kind":"both","text":"一名女子举着东西在头顶上方。"}
+{"id":"wb_3910635420697476","j":547,"object":"A","kind":"neither","text":"一名女子举着书本在头顶上方。"}
+{"id":"wb_3910635420697476","j":548,"object":"B","kind":"both","text":"左侧有一根路灯杆。"}
+{"id":"wb_3910635420697476","j":549,"object":"B","kind":"neither","text":"左侧有一根红色路灯杆。"}
+{"id":"vn_775980","j":550,"object":"A","kind":"neither","text":"A soccer ball is on the ground near a player."}
+{"id":"vn_775980","j":551,"object":"B","kind":"both","text":"A jersey is worn by a player in mid-air."}
+{"id":"vn_775980","j":552,"object":"B","kind":"neither","text":"A green jersey is worn by a player in mid-air."}
+{"id":"wb_3926912172321939","j":553,"object":"A","kind":"both","text":"一只猴子坐在木制栏杆上。"}
+{"id":"wb_3926912172321939","j":554,"object":"A","kind":"neither","text":"一只银色猴子坐在木制栏杆上。"}
+{"id":"wb_3926912172321939","j":555,"object":"B","kind":"neither","text":"木制栏杆是金属材质的。"}
+{"id":"vn_273940","j":556,"object":"A","kind":"neither","text":"A golf club is lying on the ground."}
+{"id":"vn_273940","j":557,"object":"B","kind":"both","text":"A cap is worn on the head."}
+{"id":"vn_273940","j":558,"object":"B","kind":"neither","text":"A scarf is worn on the head."}
+{"id":"vn_460098","j":559,"object":"A","kind":"neither","text":"Rickie Lambert is missing the penalty."}
+{"id":"wb_3913053856667348","j":560,"object":"A","kind":"neither","text":"一辆车装有螺旋桨。"}
+{"id":"wb_3913053856667348","j":561,"object":"B","kind":"both","text":"背景有一辆公交车。"}
+{"id":"wb_3913053856667348","j":562,"object":"B","kind":"neither","text":"背景有一辆自行车。"}
+{"id":"vn_1019879","j":563,"object":"B","kind":"both","text":"A skier moves on the snow."}
+{"id":"vn_1019879","j":564,"object":"B","kind":"neither","text":"A cyclist moves on the snow."}
+{"id":"wb_3914455593140572","j":565,"object":"A","kind":"both","text":"一只熊猫正举着一个物体。"}
+{"id":"wb_3914455593140572","j":566,"object":"A","kind":"neither","text":"一只熊猫正举着一个气球。"}
+{"id":"wb_3914455593140572","j":567,"object":"B","kind":"both","text":"一位女士站在熊猫旁边。"}
+{"id":"wb_3930098669402004","j":568,"object":"A","kind":"both","text":"人们站在地铁站台上。"}
+{"id":"wb_3930098669402004","j":569,"object":"A","kind":"neither","text":"人们坐在地铁站台上。"}
+{"id":"wb_3930098669402004","j":570,"object":"B","kind":"both","text":"一个人背着一个背包。"}
+{"id":"wb_3930098669402004","j":571,"object":"B","kind":"neither","text":"一个人背着一个透明背包。"}
+{"id":"vn_360042","j":572,"object":"A","kind":"both","text":"A ball is held in hands."}
+{"id":"vn_360042","j":573,"object":"A","kind":"neither","text":"A frisbee is held in hands."}
+{"id":"vn_360042","j":574,"object":"B","kind":"both","text":"A hoop is visible."}
+{"id":"vn_360042","j":575,"object":"B","kind":"neither","text":"A hoop is invisible."}
+{"id":"wb_3912319014910972","j":576,"object":"A","kind":"both","text":"一张桌子在房间中央。"}
+{"id":"wb_3912319014910972","j":577,"object":"A","kind":"neither","text":"一张沙发在房间中央。"}
+{"id":"wb_3912319014910972","j":578,"object":"B","kind":"both","text":"墙上挂着的电视屏幕正在播放节目。"}
+{"id":"wb_3912319014910972","j":579,"object":"B","kind":"neither","text":"墙上挂着的电视屏幕显示天气预报。"}
+{"id":"vn_435391","j":580,"object":"B","kind":"neither","text":"A glass is on the table."}
+{"id":"wb_3890289195885745","j":581,"object":"B","kind":"both","text":"一辆轿车停在路边。"}
+{"id":"wb_3890289195885745","j":582,"object":"B","kind":"neither","text":"一辆红色卡车停在路边。"}
+{"id":"vn_400247","j":583,"object":"A","kind":"both","text":"A paper document is held up by a person."}
+{"id":"vn_400247","j":584,"object":"A","kind":"neither","text":"A blue folder is held up by a person."}
+{"id":"wb_3926927775106194","j":585,"object":"B","kind":"both","text":"大岩石上有金色的汉字。"}
+{"id":"wb_3926927775106194","j":586,"object":"B","kind":"neither","text":"大岩石上有银色的汉字。"}
+{"id":"vn_447620","j":587,"object":"B","kind":"neither","text":"A coffee mug is held by the man."}
+{"id":"vn_209341","j":588,"object":"A","kind":"both","text":"Flags are being waved by protesters in the dark crowd."}
+{"id":"vn_209341","j":589,"object":"B","kind":"both","text":"A building is visible in the background."}
+{"id":"vn_281742","j":590,"object":"A","kind":"neither","text":"Fabric curtains are in front of her."}
+{"id":"vn_281742","j":591,"object":"B","kind":"both","text":"A watch is on her left wrist."}
+{"id":"wb_3929253596968926","j":592,"object":"A","kind":"both","text":"一个男人在田里。"}
+{"id":"wb_3929253596968926","j":593,"object":"A","kind":"neither","text":"一个戴牛仔帽的男人在田里。"}
+{"id":"wb_3889537719520385","j":594,"object":"A","kind":"neither","text":"一群男人站在游泳池边。"}
+{"id":"wb_3889537719520385","j":595,"object":"B","kind":"neither","text":"一个红色帽子放在架子上。"}
+{"id":"vn_1078239","j":596,"object":"A","kind":"both","text":"A boat is on the water near the shore."}
+{"id":"vn_1078239","j":597,"object":"A","kind":"neither","text":"A boat is flying in the sky near the shore."}
+{"id":"vn_1078239","j":598,"object":"B","kind":"both","text":"A row of sun loungers is on the sandy beach."}
+{"id":"vn_1519514","j":599,"object":"A","kind":"both","text":"A folder is held by a man in a suit."}
+{"id":"vn_1519514","j":600,"object":"A","kind":"neither","text":"A folder is held by a woman in a dress."}
+{"id":"wb_3917793084566840","j":601,"object":"A","kind":"neither","text":"一只黑色小猫坐在红色汽车旁。"}
+{"id":"wb_3917793084566840","j":602,"object":"B","kind":"both","text":"人行道位于狗和车的后面。"}
+{"id":"wb_3917793084566840","j":603,"object":"B","kind":"neither","text":"人行道是绿色的。"}
+{"id":"wb_3913465317576345","j":604,"object":"A","kind":"both","text":"糯米蛋上有一块食材。"}
+{"id":"wb_3913465317576345","j":605,"object":"A","kind":"neither","text":"糯米蛋上有一只蝴蝶。"}
+{"id":"wb_3913465317576345","j":606,"object":"B","kind":"neither","text":"手的指甲涂着绿色指甲油。"}
+{"id":"wb_3836898164478953","j":607,"object":"A","kind":"neither","text":"一辆白色卡车在湿滑路面上。"}
+{"id":"wb_3836898164478953","j":608,"object":"B","kind":"both","text":"路面上有一条标线。"}
+{"id":"wb_3836898164478953","j":609,"object":"B","kind":"neither","text":"路面上有一条绿色标线。"}
+{"id":"wb_3923372314180334","j":610,"object":"B","kind":"both","text":"警察穿着一件背心。"}
+{"id":"wb_3908040007233197","j":611,"object":"A","kind":"neither","text":"玻璃窗是金属材质的。"}
+{"id":"wb_3908040007233197","j":612,"object":"B","kind":"both","text":"墙上安装着一台空调机。"}
+{"id":"wb_3929142367825553","j":613,"object":"A","kind":"neither","text":"一只狗站在草地上靠近穿橙色连体衣的人。"}
+{"id":"vn_1126589","j":614,"object":"A","kind":"neither","text":"A sign advertising a political candidate is displayed in the photo."}
+{"id":"vn_1126589","j":615,"object":"B","kind":"neither","text":"An umbrella is floating in the sky."}
+{"id":"vn_312530","j":616,"object":"B","kind":"both","text":"the railing behind the players is behind the players."}
+{"id":"vn_312530","j":617,"object":"B","kind":"neither","text":"the railing behind the players is floating in the air."}
+{"id":"vn_171639","j":618,"object":"A","kind":"both","text":"The flag waves in front of the team."}
+{"id":"vn_171639","j":619,"object":"A","kind":"neither","text":"The flag is folded and displayed indoors."}
+{"id":"vn_171639","j":620,"object":"B","kind":"both","text":"The torchbearer wears a costume."}
+{"id":"vn_171639","j":621,"object":"B","kind":"neither","text":"The torchbearer wears a costume made of feathers."}
+{"id":"vn_344036","j":622,"object":"A","kind":"neither","text":"A colorful abstract mural is visible behind the person."}
+{"id":"vn_344036","j":623,"object":"B","kind":"both","text":"Idris Elba is wearing a shirt."}
+{"id":"vn_344036","j":624,"object":"B","kind":"neither","text":"Idris Elba is wearing a red jacket."}
+{"id":"vn_797399","j":625,"object":"A","kind":"both","text":"An umbrella is held over a woman."}
+{"id":"vn_797399","j":626,"object":"A","kind":"neither","text":"A green hat is worn by a woman."}
+{"id":"vn_797399","j":627,"object":"B","kind":"both","text":"A woman holds a phone."}
+{"id":"vn_797399","j":628,"object":"B","kind":"neither","text":"A man holds a phone."}
+{"id":"wb_3919496924218471","j":629,"object":"A","kind":"both","text":"地上有一堆物品。"}
+{"id":"wb_3919496924218471","j":630,"object":"A","kind":"neither","text":"地上有一堆鲜花。"}
+{"id":"wb_3914084145179010","j":631,"object":"A","kind":"both","text":"一只大熊猫抱着一个毛绒玩具。"}
+{"id":"wb_3914084145179010","j":632,"object":"A","kind":"neither","text":"一只大熊猫抱着一个穿红衣的毛绒玩具猫。"}
+{"id":"wb_3914084145179010","j":633,"object":"B","kind":"neither","text":"背景中有一株红色的蕨类植物。"}
+{"id":"vn_411651","j":634,"object":"A","kind":"both","text":"Traders are standing in front of a financial trading floor."}
+{"id":"vn_411651","j":635,"object":"A","kind":"neither","text":"Traders are wearing flag patches on their hats."}
+{"id":"vn_411651","j":636,"object":"B","kind":"neither","text":"The trader on the left holds a smartphone."}
+{"id":"wb_3929050785937455","j":637,"object":"B","kind":"neither","text":"天花板悬挂绿色气球装饰。"}
+{"id":"wb_3907308050890189","j":638,"object":"A","kind":"both","text":"医院楼顶有一个招牌。"}
+{"id":"wb_3907308050890189","j":639,"object":"A","kind":"neither","text":"医院楼顶有一个蓝色招牌。"}
+{"id":"wb_3907308050890189","j":640,"object":"B","kind":"both","text":"建筑物上有窗户。"}
+{"id":"vn_1238073","j":641,"object":"A","kind":"both","text":"Beyonce and Jay Z are on the red carpet at the Met Ball 2015."}
+{"id":"vn_1238073","j":642,"object":"B","kind":"both","text":"Kim Kardashian's gown has a train."}
+{"id":"vn_127162","j":643,"object":"A","kind":"both","text":"Microphone is held in hand."}
+{"id":"vn_127162","j":644,"object":"A","kind":"neither","text":"Microphone is mounted on a stand."}
+{"id":"vn_127162","j":645,"object":"B","kind":"neither","text":"Earpiece is in Zayn Malik's pocket."}
+{"id":"vn_57651","j":646,"object":"A","kind":"both","text":"A sign is displayed in the photo."}
+{"id":"vn_57651","j":647,"object":"B","kind":"both","text":"A fence is in the foreground."}
+{"id":"vn_57651","j":648,"object":"B","kind":"neither","text":"A stone wall is in the foreground."}
+{"id":"vn_422786","j":649,"object":"A","kind":"neither","text":"American flag behind Mitt Romney is hanging upside down."}
+{"id":"vn_422786","j":650,"object":"B","kind":"both","text":"Potted plant on the right is on the right."}
+{"id":"vn_422786","j":651,"object":"B","kind":"neither","text":"Potted plant on the right has red leaves."}
+{"id":"wb_3877899444581216","j":652,"object":"B","kind":"both","text":"背景有交通灯。"}
+{"id":"vn_1532475","j":653,"object":"A","kind":"neither","text":"Julian Assange is alone in a quiet room."}
+{"id":"vn_1532475","j":654,"object":"B","kind":"both","text":"A person is wearing a hat."}
+{"id":"vn_1532475","j":655,"object":"B","kind":"neither","text":"A person is wearing a green scarf."}
+{"id":"vn_170156","j":656,"object":"A","kind":"neither","text":"Taylor Swift is sitting in the audience."}
+{"id":"vn_170156","j":657,"object":"B","kind":"neither","text":"The backup dancer wears a hat."}
+{"id":"wb_3874231110120513","j":658,"object":"A","kind":"both","text":"游泳帽上有文字。"}
+{"id":"wb_3874231110120513","j":659,"object":"B","kind":"both","text":"背景中有泳道分隔器。"}
+{"id":"wb_3874231110120513","j":660,"object":"B","kind":"neither","text":"背景中有绿色泳道分隔器。"}
+{"id":"wb_3875815051390610","j":661,"object":"A","kind":"both","text":"一辆消防车正向燃烧建筑喷水。"}
+{"id":"wb_3875815051390610","j":662,"object":"A","kind":"neither","text":"一辆黄色挖掘机正向燃烧建筑喷水。"}
+{"id":"wb_3875815051390610","j":663,"object":"B","kind":"both","text":"前景有人在奔跑。"}
+{"id":"wb_3875815051390610","j":664,"object":"B","kind":"neither","text":"前景有人穿着白色礼服奔跑。"}
+{"id":"vn_256880","j":665,"object":"A","kind":"both","text":"Player holds a baseball bat."}
+{"id":"vn_256880","j":666,"object":"B","kind":"both","text":"A catcher is wearing protective gear."}
+{"id":"vn_256880","j":667,"object":"B","kind":"neither","text":"A catcher is wearing green protective gear."}
+{"id":"vn_751896","j":668,"object":"A","kind":"neither","text":"Kim Kardashian and Kanye West are sitting together in an indoor swimming pool."}
+{"id":"vn_751896","j":669,"object":"B","kind":"both","text":"Kim Kardashian holds a cup."}
+{"id":"vn_751896","j":670,"object":"B","kind":"neither","text":"Kim Kardashian holds a plate."}
+{"id":"vn_445866","j":671,"object":"A","kind":"both","text":"A megaphone is visible in the photo."}
+{"id":"vn_445866","j":672,"object":"B","kind":"both","text":"A scarf is wrapped around the neck."}
+{"id":"vn_445866","j":673,"object":"B","kind":"neither","text":"A scarf is tied around the waist."}
+{"id":"vn_111370","j":674,"object":"A","kind":"both","text":"Portrait of a religious figure held high in crowd."}
+{"id":"vn_111370","j":675,"object":"B","kind":"both","text":"A flag is being waved by a crowd member."}
+{"id":"vn_1683520","j":676,"object":"A","kind":"both","text":"A jet stands on display in front of a hangar."}
+{"id":"vn_1683520","j":677,"object":"A","kind":"neither","text":"A submarine is on display in front of a hangar."}
+{"id":"vn_1683520","j":678,"object":"B","kind":"both","text":"A sign hangs above the hangar door."}
+{"id":"vn_351537","j":679,"object":"A","kind":"neither","text":"Ann Romney wearing green coat, flanked by sons Ben and Matt."}
+{"id":"vn_351537","j":680,"object":"B","kind":"both","text":"The seats in the audience area are visible."}
+{"id":"vn_351537","j":681,"object":"B","kind":"neither","text":"The green chairs are visible in the audience area."}
+{"id":"vn_1006448","j":682,"object":"A","kind":"both","text":"Fans hold flags in front of railing."}
+{"id":"vn_1006448","j":683,"object":"A","kind":"neither","text":"Fans hold blue and orange flags in front of railing."}
+{"id":"wb_3874994805484470","j":684,"object":"A","kind":"both","text":"墙上贴有一张海报。"}
+{"id":"wb_3874994805484470","j":685,"object":"A","kind":"neither","text":"墙上贴有一张印着动物图案的海报。"}
+{"id":"wb_3874994805484470","j":686,"object":"B","kind":"both","text":"男子手持一台数码设备。"}
+{"id":"wb_3874994805484470","j":687,"object":"B","kind":"neither","text":"男子手持一台红色平板电脑。"}
+{"id":"vn_410629","j":688,"object":"A","kind":"both","text":"Three men are walking outside a building."}
+{"id":"vn_410629","j":689,"object":"A","kind":"neither","text":"Three men are riding bicycles outside a building."}
+{"id":"vn_836892","j":690,"object":"A","kind":"neither","text":"The Spirit of St Louis airplane is currently flying over the Atlantic Ocean."}
+{"id":"vn_836892","j":691,"object":"B","kind":"neither","text":"The grassy field is located inside a glass building."}
+{"id":"vn_1112188","j":692,"object":"A","kind":"neither","text":"A television is behind the person."}
+{"id":"vn_1112188","j":693,"object":"B","kind":"both","text":"A lamp is present in the photo."}
+{"id":"vn_1112188","j":694,"object":"B","kind":"neither","text":"A lamp with a striped shade is present in the photo."}
+{"id":"vn_881055","j":695,"object":"B","kind":"both","text":"Tennis ball in front of racket, near player's hand."}
+{"id":"vn_1239665","j":696,"object":"A","kind":"neither","text":"Barclays bank branch has a green sign on dark wall."}
+{"id":"vn_1239665","j":697,"object":"B","kind":"neither","text":"A black umbrella is lying on the ground."}
+{"id":"wb_3923318899666846","j":698,"object":"A","kind":"neither","text":"一辆红色轿车停在路边，车门敞开。"}
+{"id":"wb_3923318899666846","j":699,"object":"B","kind":"neither","text":"前景有一块带红十字的篷布。"}
+{"id":"wb_3922519947640525","j":700,"object":"A","kind":"both","text":"黄色挖掘机停在施工现场。"}
+{"id":"wb_3922519947640525","j":701,"object":"A","kind":"neither","text":"黄色挖掘机上有绿色横幅写着医疗支援队。"}
+{"id":"wb_3922519947640525","j":702,"object":"B","kind":"neither","text":"地上有一个塑料桶。"}
+{"id":"wb_3921870703019642","j":703,"object":"A","kind":"both","text":"栅栏上挂着一个标牌。"}
+{"id":"wb_3921870703019642","j":704,"object":"B","kind":"both","text":"背景中有一棵树。"}
+{"id":"wb_3921870703019642","j":705,"object":"B","kind":"neither","text":"背景中有一辆汽车。"}
+{"id":"vn_121681","j":706,"object":"B","kind":"both","text":"A poster hangs on the wall behind Ian Washburn."}
+{"id":"vn_233567","j":707,"object":"A","kind":"neither","text":"American Airlines Airbus A321 has green stripes on its fuselage."}
+{"id":"vn_233567","j":708,"object":"B","kind":"both","text":"Air traffic control tower is located at the airport."}
+{"id":"vn_233567","j":709,"object":"B","kind":"neither","text":"Air traffic control tower is located in a shopping mall."}
+{"id":"vn_1281245","j":710,"object":"A","kind":"neither","text":"A single pound coin is placed on a non-HMRC letterhead."}
+{"id":"vn_1281245","j":711,"object":"B","kind":"both","text":"The HMRC logo is displayed on the photo."}
+{"id":"vn_1281245","j":712,"object":"B","kind":"neither","text":"The HMRC logo is blue and has a star."}
+{"id":"vn_216966","j":713,"object":"A","kind":"both","text":"Salma Hayek Pinault is wearing a gown."}
+{"id":"vn_216966","j":714,"object":"A","kind":"neither","text":"Salma Hayek Pinault is wearing a suit."}
+{"id":"vn_216966","j":715,"object":"B","kind":"both","text":"The background sign is displayed at an awards ceremony."}
+{"id":"vn_216966","j":716,"object":"B","kind":"neither","text":"The background sign says 'THE EMMA STONE AWARDS'."}
+{"id":"vn_598607","j":717,"object":"A","kind":"both","text":"A laptop is visible in the photo."}
+{"id":"vn_598607","j":718,"object":"A","kind":"neither","text":"A smartphone is visible in the photo."}
+{"id":"vn_598607","j":719,"object":"B","kind":"neither","text":"A blue ribbon is on the reporter's lapel."}
+{"id":"vn_256108","j":720,"object":"A","kind":"both","text":"A flag waves in the crowd."}
+{"id":"vn_256108","j":721,"object":"A","kind":"neither","text":"A green banner waves in the crowd."}
+{"id":"vn_256108","j":722,"object":"B","kind":"neither","text":"A tree is located in the background."}
+{"id":"vn_338329","j":723,"object":"B","kind":"both","text":"California Republic bear flag has a brown bear and a green star."}
+{"id":"vn_268703","j":724,"object":"B","kind":"both","text":"A Jeep Cherokee is driving on the bridge."}
+{"id":"vn_268703","j":725,"object":"B","kind":"neither","text":"A blue SUV is driving on the bridge."}
+{"id":"vn_858154","j":726,"object":"A","kind":"both","text":"Olive Garden sign glows above a building entrance."}
+{"id":"vn_858154","j":727,"object":"A","kind":"neither","text":"Olive Garden sign glows above a tree canopy."}
+{"id":"vn_858154","j":728,"object":"B","kind":"neither","text":"Blue flowers bloom in front of the restaurant."}
+{"id":"vn_288540","j":729,"object":"A","kind":"both","text":"Tim Kaine and Anne Holton are walking in the hall of the Wells Fargo Center."}
+{"id":"vn_288540","j":730,"object":"A","kind":"neither","text":"Tim Kaine and Anne Holton are sitting at a table in the hall of the Wells Fargo Center."}
+{"id":"vn_288540","j":731,"object":"B","kind":"neither","text":"The woman in the blue dress is wearing a gold chain."}
+{"id":"vn_593348","j":732,"object":"A","kind":"both","text":"Debris wrapped in a tarp held by several people."}
+{"id":"vn_593348","j":733,"object":"A","kind":"neither","text":"Debris wrapped in a green tarp held by several people."}
+{"id":"vn_593348","j":734,"object":"B","kind":"neither","text":"A civilian is holding the tarp-covered debris."}
+{"id":"vn_149260","j":735,"object":"A","kind":"neither","text":"The Late Show desk is in a studio kitchen."}
+{"id":"vn_394320","j":736,"object":"A","kind":"both","text":"Ben Carson stands at a podium or table."}
+{"id":"vn_394320","j":737,"object":"A","kind":"neither","text":"Ben Carson stands at a chair with headphones."}
+{"id":"vn_394320","j":738,"object":"B","kind":"both","text":"Ben Carson wears a tie."}
+{"id":"vn_394320","j":739,"object":"B","kind":"neither","text":"Ben Carson wears a green scarf."}
+{"id":"vn_125015","j":740,"object":"A","kind":"both","text":"Donald Trump is wearing a cap."}
+{"id":"vn_125015","j":741,"object":"A","kind":"neither","text":"Donald Trump is wearing a green hat."}
+{"id":"vn_125015","j":742,"object":"B","kind":"both","text":"A barn is in the background."}
+{"id":"vn_718944","j":743,"object":"A","kind":"both","text":"LMA Hall of Fame event sign visible behind men."}
+{"id":"vn_718944","j":744,"object":"B","kind":"both","text":"Barclays sponsorship logo is displayed on a black background."}
+{"id":"vn_718944","j":745,"object":"B","kind":"neither","text":"Barclays sponsorship logo is displayed on a white background."}
+{"id":"wb_3913875529720251","j":746,"object":"A","kind":"neither","text":"警察抬着一头飞鸟。"}
+{"id":"wb_3913875529720251","j":747,"object":"B","kind":"both","text":"墙上挂着指示牌。"}
+{"id":"wb_3913875529720251","j":748,"object":"B","kind":"neither","text":"墙上挂着圆形镜子。"}
+{"id":"vn_295676","j":749,"object":"B","kind":"both","text":"MacKenzie Bezos holds a handbag in her left hand."}
+{"id":"vn_295676","j":750,"object":"B","kind":"neither","text":"MacKenzie Bezos holds a blue backpack in her left hand."}
+{"id":"vn_354504","j":751,"object":"A","kind":"neither","text":"A red fire truck is driving down the street."}
+{"id":"vn_354504","j":752,"object":"B","kind":"both","text":"A sign is posted on the right."}
+{"id":"vn_354504","j":753,"object":"B","kind":"neither","text":"A sign says 'EXIT' on the right."}
+{"id":"vn_238956","j":754,"object":"B","kind":"both","text":"Actress holding clutch purse."}
+{"id":"vn_238956","j":755,"object":"B","kind":"neither","text":"Actress holding silver clutch purse."}
+{"id":"wb_3905062088708206","j":756,"object":"A","kind":"both","text":"两位女士坐在椅子上交谈。"}
+{"id":"wb_3905062088708206","j":757,"object":"A","kind":"neither","text":"两位女士坐在椅子上交谈，都佩戴绿色挂绳。"}
+{"id":"wb_3905062088708206","j":758,"object":"B","kind":"both","text":"左边的扶手椅在照片中。"}
+{"id":"wb_3905062088708206","j":759,"object":"B","kind":"neither","text":"左边的扶手椅是红色的。"}
+{"id":"vn_1624749","j":760,"object":"A","kind":"neither","text":"The house is made of wood and stone."}
+{"id":"vn_1624749","j":761,"object":"B","kind":"neither","text":"Scaffolding is on the right side of the house."}
+{"id":"wb_3894158387314247","j":762,"object":"A","kind":"neither","text":"熊猫站在岩石上。"}
+{"id":"wb_3894158387314247","j":763,"object":"B","kind":"both","text":"木桩立在右侧地面。"}
+{"id":"wb_3894158387314247","j":764,"object":"B","kind":"neither","text":"木桩是绿色的。"}
+{"id":"vn_900914","j":765,"object":"A","kind":"both","text":"A man is wearing a cap and a shirt."}
+{"id":"vn_900914","j":766,"object":"A","kind":"neither","text":"A man is wearing a hat and jeans."}
+{"id":"vn_900914","j":767,"object":"B","kind":"neither","text":"a logo is on the man's red shirt."}
+{"id":"wb_3929510544241343","j":768,"object":"A","kind":"both","text":"麦克风上有标志。"}
+{"id":"wb_3929510544241343","j":769,"object":"A","kind":"neither","text":"麦克风上没有标志。"}
+{"id":"wb_3929510544241343","j":770,"object":"B","kind":"both","text":"一个人穿着一件红色外套。"}
+{"id":"wb_3929510544241343","j":771,"object":"B","kind":"neither","text":"一个人穿着一件红色外套，带有绿色毛领。"}
+{"id":"vn_241498","j":772,"object":"A","kind":"both","text":"The steps of the Capitol are located at the entrance of the building."}
+{"id":"vn_241498","j":773,"object":"A","kind":"neither","text":"The steps of the Capitol are made of glass."}
+{"id":"vn_241498","j":774,"object":"B","kind":"both","text":"the columns flanking the entrance are located at the entrance."}
+{"id":"vn_241498","j":775,"object":"B","kind":"neither","text":"the columns flanking the entrance are green."}
+{"id":"vn_1557415","j":776,"object":"A","kind":"both","text":"Bishop Joseph Toal is wearing headwear."}
+{"id":"vn_1557415","j":777,"object":"A","kind":"neither","text":"Bishop Joseph Toal is wearing a black beret."}
+{"id":"vn_1557415","j":778,"object":"B","kind":"both","text":"A wooden chair is in the photo."}
+{"id":"vn_1557415","j":779,"object":"B","kind":"neither","text":"A metal chair is in the photo."}
+{"id":"vn_115257","j":780,"object":"A","kind":"both","text":"Emergency vehicles are on the street."}
+{"id":"vn_115257","j":781,"object":"A","kind":"neither","text":"Emergency vehicles are inside a garage."}
+{"id":"vn_115257","j":782,"object":"B","kind":"both","text":"A building has a sign with white letters."}
+{"id":"vn_115257","j":783,"object":"B","kind":"neither","text":"A building has a sign with red letters."}
+{"id":"vn_1467123","j":784,"object":"A","kind":"both","text":"A sign is displayed in red letters."}
+{"id":"vn_1467123","j":785,"object":"B","kind":"both","text":"A woman is wearing a shirt on her upper body."}
+{"id":"vn_521182","j":786,"object":"A","kind":"both","text":"A race bib is on the man's chest."}
+{"id":"vn_521182","j":787,"object":"A","kind":"neither","text":"A race bib with the number 12345 is on the man's chest."}
+{"id":"wb_3925342353614660","j":788,"object":"A","kind":"neither","text":"工业塔上有APPLE标志。"}
+{"id":"wb_3925342353614660","j":789,"object":"B","kind":"both","text":"右侧冷却塔位于工厂区域。"}
+{"id":"wb_3925342353614660","j":790,"object":"B","kind":"neither","text":"右侧冷却塔呈绿色。"}
+{"id":"wb_3919602968603300","j":791,"object":"B","kind":"both","text":"讲台上有一束花。"}
+{"id":"wb_3919602968603300","j":792,"object":"B","kind":"neither","text":"讲台上的花束是紫色和黄色的。"}
+{"id":"vn_1159355","j":793,"object":"B","kind":"neither","text":"A Canadian flag is on a pole behind the stage."}
+{"id":"vn_311967","j":794,"object":"A","kind":"both","text":"Two athletes wear medals around their necks."}
+{"id":"vn_311967","j":795,"object":"B","kind":"neither","text":"A camera on tripod is mounted on a wall."}
+{"id":"vn_589938","j":796,"object":"A","kind":"neither","text":"Beer kegs have 'LIVERPOOL' written in blue on their sides."}
+{"id":"vn_1501127","j":797,"object":"A","kind":"both","text":"Michael Sheen is carrying an object."}
+{"id":"vn_1501127","j":798,"object":"A","kind":"neither","text":"Michael Sheen is carrying a feathered hat."}
+{"id":"vn_1501127","j":799,"object":"B","kind":"neither","text":"A police officer is wearing a balaclava."}
+{"id":"vn_410193","j":800,"object":"A","kind":"neither","text":"A blue pickup truck is on the track."}
+{"id":"vn_410193","j":801,"object":"B","kind":"neither","text":"A wall with 'MELBOURNE' written on it."}
+{"id":"vn_1154176","j":802,"object":"A","kind":"neither","text":"David Cameron is speaking at a beachside event."}
+{"id":"vn_1154176","j":803,"object":"B","kind":"both","text":"The exposed metal beams on the ceiling are visible."}
+{"id":"vn_1154176","j":804,"object":"B","kind":"neither","text":"The exposed metal beams on the ceiling are painted green."}
+{"id":"wb_3918615675992709","j":805,"object":"A","kind":"both","text":"一个白色冰箱位于照片中。"}
+{"id":"wb_3918615675992709","j":806,"object":"A","kind":"neither","text":"一个彩色电视机位于照片中。"}
+{"id":"wb_3918615675992709","j":807,"object":"B","kind":"both","text":"房间右侧有一把办公椅。"}
+{"id":"wb_3922452863912265","j":808,"object":"A","kind":"both","text":"一名男子身穿白色Polo衫。"}
+{"id":"wb_3922452863912265","j":809,"object":"A","kind":"neither","text":"一名男子手持乐器。"}
+{"id":"wb_3922452863912265","j":810,"object":"B","kind":"both","text":"背景板上有一个红色图案。"}
+{"id":"wb_3922452863912265","j":811,"object":"B","kind":"neither","text":"背景板上有绿色圆形图案。"}
+{"id":"vn_187900","j":812,"object":"A","kind":"both","text":"A sign is mounted on the building."}
+{"id":"vn_187900","j":813,"object":"A","kind":"neither","text":"A sign with the letters 'ABC' is mounted on the building."}
+{"id":"wb_3922828757415110","j":814,"object":"A","kind":"neither","text":"一辆红色跑车停在沙地上。"}
+{"id":"wb_3922828757415110","j":815,"object":"B","kind":"both","text":"车牌安装在车辆前部。"}
+{"id":"vn_1619617","j":816,"object":"A","kind":"both","text":"A tuber is enjoying snow at Fenway Park."}
+{"id":"vn_1619617","j":817,"object":"A","kind":"neither","text":"A tuber is enjoying rain at Fenway Park."}
+{"id":"vn_1619617","j":818,"object":"B","kind":"both","text":"The Boston Red Sox logo is on the green wall."}
+{"id":"vn_1511333","j":819,"object":"A","kind":"both","text":"A person holds a flag."}
+{"id":"vn_1511333","j":820,"object":"A","kind":"neither","text":"A person holds a balloon."}
+{"id":"vn_1511333","j":821,"object":"B","kind":"both","text":"A bus is visible on the street."}
+{"id":"vn_1511333","j":822,"object":"B","kind":"neither","text":"A train is visible on the street."}
+{"id":"vn_172113","j":823,"object":"A","kind":"both","text":"Karl A Racine is speaking at a forum."}
+{"id":"vn_172113","j":824,"object":"A","kind":"neither","text":"Karl A Racine is speaking at a concert."}
+{"id":"vn_172113","j":825,"object":"B","kind":"neither","text":"The clock is on the right wall."}
+{"id":"wb_3890358058258705","j":826,"object":"A","kind":"both","text":"一辆车停在草地上。"}
+{"id":"wb_3890358058258705","j":827,"object":"A","kind":"neither","text":"一辆车停在水里。"}
+{"id":"wb_3890358058258705","j":828,"object":"B","kind":"both","text":"旗杆上挂着一面旗帜。"}
+{"id":"wb_3890358058258705","j":829,"object":"B","kind":"neither","text":"旗杆上挂着绿色旗帜。"}
+{"id":"vn_231728","j":830,"object":"A","kind":"neither","text":"A clock is behind the woman."}
+{"id":"wb_3907982943225405","j":831,"object":"A","kind":"neither","text":"喷气机尾喷口喷出绿色烟雾。"}
+{"id":"vn_371395","j":832,"object":"A","kind":"both","text":"Bruce Springsteen holds a guitar."}
+{"id":"vn_371395","j":833,"object":"A","kind":"neither","text":"Bruce Springsteen holds a drum."}
+{"id":"vn_371395","j":834,"object":"B","kind":"both","text":"Stage lights are on the stage."}
+{"id":"vn_371395","j":835,"object":"B","kind":"neither","text":"Stage lights are off the stage."}
+{"id":"vn_381230","j":836,"object":"A","kind":"both","text":"Background shows a logo."}
+{"id":"vn_381230","j":837,"object":"B","kind":"neither","text":"Woman on right wears a cowboy hat."}
+{"id":"vn_510029","j":838,"object":"A","kind":"both","text":"A white and blue Formula 1 car is visible in the photo."}
+{"id":"vn_510029","j":839,"object":"A","kind":"neither","text":"A red and green Formula 1 car is visible in the photo."}
+{"id":"vn_510029","j":840,"object":"B","kind":"both","text":"A large tree is in the background."}
+{"id":"vn_510029","j":841,"object":"B","kind":"neither","text":"A small bush is in the background."}
+{"id":"vn_766837","j":842,"object":"A","kind":"both","text":"A man in a black tracksuit is visible in the photo."}
+{"id":"vn_766837","j":843,"object":"A","kind":"neither","text":"A man in a white suit is visible in the photo."}
+{"id":"vn_766837","j":844,"object":"B","kind":"neither","text":"A metal can rests on the bench."}
+{"id":"wb_3922585630487022","j":845,"object":"A","kind":"both","text":"一个锅放在炉子上。"}
+{"id":"wb_3922585630487022","j":846,"object":"B","kind":"neither","text":"一个电炉灶的表面放置着书本。"}
+{"id":"vn_794796","j":847,"object":"A","kind":"neither","text":"Pryor holds a hat near his mouth."}
+{"id":"vn_398821","j":848,"object":"A","kind":"both","text":"A banner is held by protesters."}
+{"id":"vn_398821","j":849,"object":"A","kind":"neither","text":"A banner is hanging from a building."}
+{"id":"vn_919307","j":850,"object":"A","kind":"both","text":"Liverpool FC jersey is displayed in the photo."}
+{"id":"vn_919307","j":851,"object":"A","kind":"neither","text":"Liverpool FC jersey has Nike sponsor logo."}
+{"id":"vn_919307","j":852,"object":"B","kind":"both","text":"The player wears gloves."}
+{"id":"vn_919307","j":853,"object":"B","kind":"neither","text":"The player wears no gloves."}
+{"id":"vn_788433","j":854,"object":"A","kind":"both","text":"Rugby ball held in player's hands."}
+{"id":"vn_788433","j":855,"object":"B","kind":"neither","text":"A paved asphalt surface is visible in the photo."}
+{"id":"vn_1560553","j":856,"object":"A","kind":"both","text":"Collapsed building is located in the city center."}
+{"id":"vn_1560553","j":857,"object":"A","kind":"neither","text":"Collapsed building is floating in the sky."}
+{"id":"vn_1560553","j":858,"object":"B","kind":"both","text":"A fire truck is parked near rubble."}
+{"id":"vn_884898","j":859,"object":"A","kind":"neither","text":"Demonstrators wave green flags with yellow stars."}
+{"id":"vn_884898","j":860,"object":"B","kind":"both","text":"Buildings are visible in the background."}
+{"id":"vn_884898","j":861,"object":"B","kind":"neither","text":"Buildings in the background are blue."}
+{"id":"vn_206856","j":862,"object":"A","kind":"neither","text":"Ang Lee's tuxedo is made of denim."}
+{"id":"vn_323372","j":863,"object":"A","kind":"both","text":"Jeremy Scott is helping Nicki Minaj with her dress."}
+{"id":"vn_323372","j":864,"object":"A","kind":"neither","text":"Jeremy Scott is helping Nicki Minaj with her hat."}
+{"id":"vn_323372","j":865,"object":"B","kind":"both","text":"The carpet is on the ground."}
+{"id":"vn_323372","j":866,"object":"B","kind":"neither","text":"The carpet is hanging from the ceiling."}
+{"id":"wb_3911013084436783","j":867,"object":"A","kind":"both","text":"纪念石上刻有文字。"}
+{"id":"wb_3911013084436783","j":868,"object":"A","kind":"neither","text":"纪念石上刻有图案。"}
+{"id":"wb_3911013084436783","j":869,"object":"B","kind":"neither","text":"前景中有一束向日葵。"}
+{"id":"wb_3920283243580477","j":870,"object":"A","kind":"both","text":"一群人在台上手持信封和花束。"}
+{"id":"wb_3920283243580477","j":871,"object":"B","kind":"both","text":"背景有一面横幅，上面有白色文字。"}
+{"id":"wb_3920283243580477","j":872,"object":"B","kind":"neither","text":"背景有一面蓝色横幅，上面有白色文字。"}
+{"id":"wb_3929028865590399","j":873,"object":"A","kind":"both","text":"大屏幕显示文字。"}
+{"id":"wb_3929028865590399","j":874,"object":"B","kind":"both","text":"讲台立于舞台右侧。"}
+{"id":"vn_125887","j":875,"object":"A","kind":"both","text":"A sign is displayed in the window of the former West End Cinema."}
+{"id":"wb_3923257042257714","j":876,"object":"A","kind":"both","text":"一辆汽车停在路边。"}
+{"id":"wb_3923257042257714","j":877,"object":"A","kind":"neither","text":"一辆自行车停在路边。"}
+{"id":"wb_3923257042257714","j":878,"object":"B","kind":"both","text":"一个穿羽绒服的人在场。"}
+{"id":"vn_353875","j":879,"object":"A","kind":"both","text":"A podium with a sign is visible."}
+{"id":"vn_353875","j":880,"object":"B","kind":"neither","text":"A green banner hangs on the wall behind the speaker."}
+{"id":"vn_384981","j":881,"object":"A","kind":"both","text":"Jennifer Aniston is wearing a black dress."}
+{"id":"vn_384981","j":882,"object":"A","kind":"neither","text":"Jennifer Aniston is wearing a white suit."}
+{"id":"vn_384981","j":883,"object":"B","kind":"neither","text":"The Oscar statue logo appears in red on the backdrop."}
+{"id":"vn_259149","j":884,"object":"A","kind":"neither","text":"A cheerleader holds a microphone."}
+{"id":"vn_259149","j":885,"object":"B","kind":"both","text":"A person is in the background."}
+{"id":"vn_259149","j":886,"object":"B","kind":"neither","text":"A person in the background wears a blue suit."}
+{"id":"vn_1497962","j":887,"object":"A","kind":"both","text":"A protest sign is visible in the photo."}
+{"id":"vn_1497962","j":888,"object":"A","kind":"neither","text":"A protest sign reads 'PEACE IS LOVE' in green letters."}
+{"id":"vn_1497962","j":889,"object":"B","kind":"both","text":"A person is in the background."}
+{"id":"wb_3908367070105662","j":890,"object":"A","kind":"both","text":"墙上挂着一个相框。"}
+{"id":"wb_3908367070105662","j":891,"object":"A","kind":"neither","text":"墙上挂着一个相框，里面是一幅油画。"}
+{"id":"wb_3908367070105662","j":892,"object":"B","kind":"both","text":"前景中一名男子拿着一个安全帽。"}
+{"id":"wb_3908367070105662","j":893,"object":"B","kind":"neither","text":"前景中一名男子拿着绿色安全帽。"}
+{"id":"vn_783229","j":894,"object":"A","kind":"both","text":"Vines or grass cover the street beside the house."}
+{"id":"vn_783229","j":895,"object":"B","kind":"both","text":"A sign stands on the roadside."}
+{"id":"wb_3918167556156250","j":896,"object":"A","kind":"neither","text":"一辆自行车卡在地下通道内。"}
+{"id":"vn_46135","j":897,"object":"B","kind":"both","text":"A large Apple logo appears behind him."}
+{"id":"wb_3905734426842963","j":898,"object":"B","kind":"both","text":"女子背着一个手提包，挂在左肩。"}
+{"id":"wb_3905734426842963","j":899,"object":"B","kind":"neither","text":"女子背着绿色手提包，挂在左肩。"}
+{"id":"vn_453177","j":900,"object":"A","kind":"both","text":"A cat is on a wooden structure."}
+{"id":"vn_453177","j":901,"object":"A","kind":"neither","text":"A dog is standing on the wooden structure."}
+{"id":"vn_453177","j":902,"object":"B","kind":"neither","text":"A person wears a metal helmet."}
+{"id":"vn_1650624","j":903,"object":"B","kind":"both","text":"A man is standing beside a tombstone."}
+{"id":"vn_1650624","j":904,"object":"B","kind":"neither","text":"A man is sitting on a bench beside a tombstone."}
+{"id":"wb_3923633829316667","j":905,"object":"A","kind":"both","text":"交通指示牌位于街道旁。"}
+{"id":"wb_3923633829316667","j":906,"object":"A","kind":"neither","text":"交通指示牌位于商场内部。"}
+{"id":"wb_3923633829316667","j":907,"object":"B","kind":"both","text":"底部左侧可见雕塑。"}
+{"id":"wb_3879802324422138","j":908,"object":"A","kind":"both","text":"白色医疗包上有标志。"}
+{"id":"wb_3879802324422138","j":909,"object":"A","kind":"neither","text":"白色医疗包上有绿色圆形标志。"}
+{"id":"wb_3879802324422138","j":910,"object":"B","kind":"both","text":"军装是制服。"}
+{"id":"wb_3879802324422138","j":911,"object":"B","kind":"neither","text":"军装是红色的。"}
+{"id":"vn_807442","j":912,"object":"A","kind":"neither","text":"A man is wearing a Moschino red dress."}
+{"id":"vn_807442","j":913,"object":"B","kind":"neither","text":"A blue ceramic vase is on the floor."}
+{"id":"vn_189662","j":914,"object":"A","kind":"neither","text":"A small potted fir tree on a stand stands beside cranes in forest."}
+{"id":"vn_189662","j":915,"object":"B","kind":"both","text":"A building appears behind trees in distance."}
+{"id":"vn_189662","j":916,"object":"B","kind":"neither","text":"A boat appears behind trees in distance."}
+{"id":"vn_612934","j":917,"object":"A","kind":"neither","text":"A tennis racket is lying on the ground."}
+{"id":"vn_612934","j":918,"object":"B","kind":"both","text":"Tennis ball airborne, near racket."}
+{"id":"vn_301130","j":919,"object":"A","kind":"both","text":"A flag with white stars is displayed."}
+{"id":"vn_301130","j":920,"object":"A","kind":"neither","text":"A flag with black stars and green lettering is displayed."}
+{"id":"vn_301130","j":921,"object":"B","kind":"both","text":"A blue sign with white stars is displayed."}
+{"id":"vn_301130","j":922,"object":"B","kind":"neither","text":"A red sign with black stripes is displayed."}
+{"id":"wb_3919686560967533","j":923,"object":"A","kind":"neither","text":"两个箱子上印有北京字样。"}
+{"id":"wb_3919686560967533","j":924,"object":"B","kind":"both","text":"地上放着一个秤。"}
+{"id":"wb_3919686560967533","j":925,"object":"B","kind":"neither","text":"地上放着一个温度计。"}
+{"id":"wb_3922828262590372","j":926,"object":"A","kind":"both","text":"大黑框内有一个汉字。"}
+{"id":"wb_3922828262590372","j":927,"object":"A","kind":"neither","text":"大黑框内有一个英文单词。"}
+{"id":"vn_102333","j":928,"object":"A","kind":"both","text":"Models wear beige garments at a fashion show."}
+{"id":"vn_102333","j":929,"object":"A","kind":"neither","text":"Models wear multicolored patterned outfits at a fashion show."}
+{"id":"vn_102333","j":930,"object":"B","kind":"neither","text":"The runway surface is textured and rough."}
+{"id":"vn_963551","j":931,"object":"A","kind":"neither","text":"Mike Ellery is sitting on the bench."}
+{"id":"vn_963551","j":932,"object":"B","kind":"both","text":"The LV= sign is visible in the background."}
+{"id":"wb_3903985117301053","j":933,"object":"A","kind":"neither","text":"一辆自行车停在路边。"}
+{"id":"wb_3903985117301053","j":934,"object":"B","kind":"both","text":"绿色路牌上写有文字。"}
+{"id":"wb_3903985117301053","j":935,"object":"B","kind":"neither","text":"绿色路牌上写有“北京”字样。"}
+{"id":"wb_3915828724662873","j":936,"object":"A","kind":"both","text":"消防车和应急人员在街道旁。"}
+{"id":"wb_3915828724662873","j":937,"object":"A","kind":"neither","text":"消防车和应急人员在公园里。"}
+{"id":"wb_3902166869257037","j":938,"object":"A","kind":"neither","text":"高楼大厦的天空和建筑表面被彩虹笼罩。"}
+{"id":"wb_3902166869257037","j":939,"object":"B","kind":"both","text":"楼顶有一个标志牌。"}
+{"id":"wb_3902166869257037","j":940,"object":"B","kind":"neither","text":"楼顶有一个蓝色的标志牌。"}
+{"id":"wb_3872617587020930","j":941,"object":"A","kind":"both","text":"一个标牌挂在紫色边框的牌子上。"}
+{"id":"wb_3872617587020930","j":942,"object":"A","kind":"neither","text":"一个标牌挂在绿色边框的牌子上。"}
+{"id":"wb_3872617587020930","j":943,"object":"B","kind":"both","text":"人群前方有一条绳子栏杆。"}
+{"id":"vn_1507884","j":944,"object":"B","kind":"neither","text":"Kevin Spacey wears a dress."}
+{"id":"vn_1618530","j":945,"object":"A","kind":"neither","text":"The prison door has carved wooden symbols."}
+{"id":"vn_1618530","j":946,"object":"B","kind":"neither","text":"A street lamp is hanging from a tree."}
+{"id":"wb_3885460361150490","j":947,"object":"A","kind":"both","text":"横幅上写着黑色大字。"}
+{"id":"wb_3885460361150490","j":948,"object":"A","kind":"neither","text":"横幅上写着彩色小字。"}
+{"id":"wb_3915201696862137","j":949,"object":"A","kind":"both","text":"桌上有一个名牌。"}
+{"id":"wb_3915201696862137","j":950,"object":"A","kind":"neither","text":"桌上有一个写着‘李四’的名牌。"}
+{"id":"wb_3915201696862137","j":951,"object":"B","kind":"both","text":"桌上有一束花。"}
+{"id":"vn_1235232","j":952,"object":"A","kind":"both","text":"Cleethorpes pier is located in a coastal town."}
+{"id":"vn_1235232","j":953,"object":"A","kind":"neither","text":"Cleethorpes pier has a wooden lighthouse."}
+{"id":"vn_1235232","j":954,"object":"B","kind":"neither","text":"Donkeys wear blue bridles."}
+{"id":"vn_1105485","j":955,"object":"A","kind":"both","text":"A white t-shirt is visible in the photo."}
+{"id":"vn_1105485","j":956,"object":"A","kind":"neither","text":"A black t-shirt has text 'FRANKIE SAY RELAX DON'T DO IT!'."}
+{"id":"vn_1105485","j":957,"object":"B","kind":"neither","text":"The man on the left wears a hat."}
+{"id":"vn_332498","j":958,"object":"A","kind":"both","text":"A tree is near the entrance to River Road Estates."}
+{"id":"vn_332498","j":959,"object":"A","kind":"neither","text":"A fence blocks the entrance to River Road Estates."}
+{"id":"vn_1170394","j":960,"object":"A","kind":"neither","text":"A soccer ball is in the player's hand."}
+{"id":"vn_1170394","j":961,"object":"B","kind":"both","text":"Headband on player's head."}
+{"id":"wb_3905004291289093","j":962,"object":"A","kind":"neither","text":"书架位于户外。"}
+{"id":"wb_3905004291289093","j":963,"object":"B","kind":"neither","text":"大盆栽植物是紫色的。"}
+{"id":"vn_810386","j":964,"object":"A","kind":"both","text":"Turkish soldiers are on patrol on a road in Sirnak province."}
+{"id":"vn_810386","j":965,"object":"A","kind":"neither","text":"Turkish soldiers are on patrol in a forest clearing near the border."}
+{"id":"vn_810386","j":966,"object":"B","kind":"both","text":"A road sign is on the left side of the road."}
+{"id":"vn_425779","j":967,"object":"A","kind":"both","text":"A banner with the word 'BERNIE' is displayed."}
+{"id":"vn_425779","j":968,"object":"A","kind":"neither","text":"A banner with the word 'BERNIE' and a green circle is displayed."}
+{"id":"vn_425779","j":969,"object":"B","kind":"both","text":"A tree is in the background behind people."}
+{"id":"vn_377885","j":970,"object":"A","kind":"neither","text":"A movie theater marquee hangs above the entrance."}
+{"id":"vn_377885","j":971,"object":"B","kind":"both","text":"A metal railing runs along the balcony edge."}
+{"id":"wb_3891392030334475","j":972,"object":"A","kind":"both","text":"一位女士穿着裙子站立着。"}
+{"id":"wb_3891392030334475","j":973,"object":"A","kind":"neither","text":"一位女士穿着运动短裤站立着。"}
+{"id":"wb_3891392030334475","j":974,"object":"B","kind":"both","text":"上方悬挂着一盏吊灯。"}
+{"id":"vn_95247","j":975,"object":"A","kind":"neither","text":"A person stands in the background."}
+{"id":"vn_95247","j":976,"object":"B","kind":"both","text":"A signpost is visible in the photo."}
+{"id":"vn_1051452","j":977,"object":"A","kind":"neither","text":"Italian Guardia di Finanza vessel Denaro is sailing in open sea."}
+{"id":"vn_1051452","j":978,"object":"B","kind":"both","text":"Stack of tires on the dock near water."}
+{"id":"wb_3877124479715745","j":979,"object":"A","kind":"both","text":"照片中摆放着蜡烛。"}
+{"id":"vn_863425","j":980,"object":"A","kind":"neither","text":"The car park is completely empty."}
+{"id":"vn_863425","j":981,"object":"B","kind":"both","text":"The exit sign is mounted on the wall."}
+{"id":"wb_3916637470407872","j":982,"object":"A","kind":"both","text":"桌上有一个黑色瓶子，瓶盖在旁，药片散落。"}
+{"id":"wb_3916637470407872","j":983,"object":"B","kind":"neither","text":"桌上有一个绿色塑料袋。"}
+{"id":"wb_3915201734638766","j":984,"object":"A","kind":"both","text":"北京邮电大学校门位于校园入口处。"}
+{"id":"wb_3915201734638766","j":985,"object":"A","kind":"neither","text":"北京邮电大学校门上有银色装饰字样。"}
+{"id":"wb_3915201734638766","j":986,"object":"B","kind":"neither","text":"背景有一座平房。"}
+{"id":"vn_547152","j":987,"object":"A","kind":"neither","text":"Strawberries are on a table in the photo."}
+{"id":"vn_547152","j":988,"object":"B","kind":"neither","text":"Black plastic mulch sheets are floating in the air between rows."}
+{"id":"vn_1075427","j":989,"object":"A","kind":"both","text":"A sign is behind Ed Miliband."}
+{"id":"vn_1075427","j":990,"object":"A","kind":"neither","text":"A green sign is behind Ed Miliband."}
+{"id":"vn_1075427","j":991,"object":"B","kind":"both","text":"A woman is in the background."}
+{"id":"vn_1075427","j":992,"object":"B","kind":"neither","text":"A man is in the background."}
+{"id":"vn_384699","j":993,"object":"B","kind":"both","text":"A large bow hangs on the right side of the porch."}
+{"id":"wb_3928043062549120","j":994,"object":"A","kind":"both","text":"一辆车停在街道右侧。"}
+{"id":"wb_3928043062549120","j":995,"object":"A","kind":"neither","text":"一辆自行车停在街道右侧。"}
+{"id":"wb_3928043062549120","j":996,"object":"B","kind":"both","text":"一个人正在走路。"}
+{"id":"vn_1041039","j":997,"object":"A","kind":"both","text":"A boat is on the water."}
+{"id":"vn_1041039","j":998,"object":"A","kind":"neither","text":"A boat is on land."}
+{"id":"vn_1041039","j":999,"object":"B","kind":"neither","text":"Seagulls are swimming in the ocean."}
+{"id":"vn_1255765","j":1000,"object":"A","kind":"both","text":"Artillery piece is positioned outdoors."}
+{"id":"vn_1255765","j":1001,"object":"B","kind":"neither","text":"A fire hydrant is visible in the background."}
+{"id":"vn_439274","j":1002,"object":"A","kind":"both","text":"A podium has a blue sign with white text."}
+{"id":"vn_439274","j":1003,"object":"A","kind":"neither","text":"A podium has a red sign with black text."}
+{"id":"vn_439274","j":1004,"object":"B","kind":"neither","text":"A Canadian flag is in the background."}
+{"id":"wb_3909410113640019","j":1005,"object":"A","kind":"neither","text":"圆形标志被方形图案取代。"}
+{"id":"vn_275173","j":1006,"object":"A","kind":"both","text":"Golden Globe Awards sign visible in background."}
+{"id":"vn_275173","j":1007,"object":"B","kind":"both","text":"The carpet is underfoot."}
+{"id":"vn_275173","j":1008,"object":"B","kind":"neither","text":"The carpet is over the head."}
+{"id":"wb_3916237333084968","j":1009,"object":"A","kind":"neither","text":"一辆白色摩托车停在路边。"}
+{"id":"wb_3916237333084968","j":1010,"object":"B","kind":"both","text":"背景中有一台挖掘机。"}
+{"id":"wb_3916237333084968","j":1011,"object":"B","kind":"neither","text":"背景中有一台绿色挖掘机。"}
+{"id":"vn_114244","j":1012,"object":"A","kind":"both","text":"A woman is clapping hands."}
+{"id":"vn_114244","j":1013,"object":"A","kind":"neither","text":"A man is clapping hands."}
+{"id":"vn_114244","j":1014,"object":"B","kind":"neither","text":"A flag appears in the background."}
+{"id":"vn_991333","j":1015,"object":"A","kind":"both","text":"A sign stands in front of a house."}
+{"id":"vn_991333","j":1016,"object":"A","kind":"neither","text":"A sign stands inside the house."}
+{"id":"vn_991333","j":1017,"object":"B","kind":"both","text":"A sidewalk runs beside the houses."}
+{"id":"vn_991333","j":1018,"object":"B","kind":"neither","text":"A grassy path runs beside the houses."}
+{"id":"wb_3898671382627166","j":1019,"object":"A","kind":"neither","text":"蓝色背景上有一个黄色停车标志。"}
+{"id":"wb_3898671382627166","j":1020,"object":"B","kind":"both","text":"背景有窗帘。"}
+{"id":"wb_3898671382627166","j":1021,"object":"B","kind":"neither","text":"背景有蓝色窗帘。"}
+{"id":"wb_3912439810622329","j":1022,"object":"A","kind":"neither","text":"一个米色手提箱箱盖上有绿色图案。"}
+{"id":"wb_3912439810622329","j":1023,"object":"B","kind":"neither","text":"一个人穿着彩虹色夹克，正拿着手提箱。"}
+{"id":"wb_3913813864836815","j":1024,"object":"A","kind":"neither","text":"一辆白色敞篷跑车停在土路上。"}
+{"id":"wb_3879721789887412","j":1025,"object":"A","kind":"both","text":"病床头板上有一个标志牌。"}
+{"id":"wb_3879721789887412","j":1026,"object":"B","kind":"neither","text":"一个蓝色袋子放在病床上。"}
+{"id":"vn_332300","j":1027,"object":"A","kind":"both","text":"A sign with white text is visible."}
+{"id":"vn_332300","j":1028,"object":"A","kind":"neither","text":"A sign with green text reads 'Supporting us'."}
+{"id":"vn_332300","j":1029,"object":"B","kind":"neither","text":"A British flag is visible in the background."}

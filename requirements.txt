@@ -1,0 +1,9 @@
+numpy
+Pillow>=10.1
+scipy
+opencv-python-headless
+torch
+torchvision
+transformers==5.22.1
+accelerate
+peft==0.22.0

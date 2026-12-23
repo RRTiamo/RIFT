@@ -48,6 +48,10 @@ EditFact 五折交叉验证，按新闻事件划分：
 
 <p align="center"><img src="assets/analysis.png" width="760" alt="误判构成、改动面积与真假变化"></p>
 
+10 种转发条件下，RIFT 的得分均高于 Qwen3-VL-8B 的四种用法。不经重新训练，直接用于图像来源和编辑器都不同的 MagicBrush 与 MLLM-Edit，宏平均 F1 分别为 74.74 和 75.84；MLLM-Edit 的 6 种商用编辑器上，RIFT 均领先。MagicBrush 只重绘局部，改用像素差分筛选编辑图像后，得分升至 89.25。
+
+<p align="center"><img src="assets/transfer.png" width="820" alt="外部数据集与 6 种编辑器上的检测结果"></p>
+
 每条判断都能追溯到编辑概率 $p_e$ 和陈述真假改变的概率 $p_f$：
 
 <p align="center"><img src="assets/cases.jpg" width="820" alt="编辑判定与双图核验实例"></p>

@@ -1,4 +1,4 @@
-"""EditFact v3: statements, event-level folds and paired examples.
+"""EditFact: statements, event-level folds and paired examples.
 
 In every derived array p=0,1,2 indexes Q0, QB, QA in that order. Slot 3 was
 the source caption in the construction pipeline and is not a training input.

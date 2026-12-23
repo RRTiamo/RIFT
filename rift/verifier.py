@@ -1,4 +1,4 @@
-"""Qwen verifier and input templates used by the third manuscript."""
+"""Qwen verifier and input templates."""
 
 import os
 
